@@ -33,8 +33,8 @@
     }
   ],
   "metric_id": "m3_audit",
-  "run_id": "20261130T164628Z-e68edf65f409",
-  "repo_sha": "e68edf65f409777d297e5d861ed80e317f71ddf4",
+  "run_id": "20261130T170931Z-f579892a52be",
+  "repo_sha": "f579892a52be0bf9796c3fa679ef6ef048d67b3d",
   "git_dirty": false,
-  "written_at": "2026-11-30T16:46:47.406458+00:00"
+  "written_at": "2026-11-30T17:09:51.100099+00:00"
 }

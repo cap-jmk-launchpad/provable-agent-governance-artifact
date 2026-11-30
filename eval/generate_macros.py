@@ -82,7 +82,7 @@ def abstract_latency_note(m1: dict, m2: dict) -> str:
         verb = "is" if len(flags) == 1 else "are"
         return (
             f"{join} {verb} outlier-sensitive; Table~\\ref{{tab:eval-latency}} reports medians, "
-            "p95, p99, and per-seed max"
+            "p95, p99, and pooled max"
         )
     m1_max = float(m1.get("latency_ms_max", m1.get("latency_ms_mean", 0.0)))
     m2_max_ms = 1000.0 * float(m2.get("halt_to_reject_s_max", m2.get("halt_to_reject_s_mean", 0.0)))
@@ -234,9 +234,13 @@ def main() -> None:
         f"\\newcommand{{\\EvalMOneLatPooledInline}}{{{m1.get('latency_ms_pooled_mean', m1['latency_ms_mean']):.3f}$\\pm${m1.get('latency_ms_pooled_std', m1['latency_ms_std']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMOneLat}}{{{fmt(m1.get('latency_ms_pooled_mean', m1['latency_ms_mean']), m1.get('latency_ms_pooled_std', m1['latency_ms_std']), n1)}\\,ms}}",
         f"\\newcommand{{\\EvalMOneLatMed}}{{{m1.get('latency_ms_median', m1['latency_ms_mean']):.3f}}}",
+        f"\\newcommand{{\\EvalMOneLatMedMs}}{{{m1.get('latency_ms_median', m1['latency_ms_mean']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMOneLatPtf}}{{{m1.get('latency_ms_p95', m1['latency_ms_mean']):.3f}}}",
+        f"\\newcommand{{\\EvalMOneLatPtfMs}}{{{m1.get('latency_ms_p95', m1['latency_ms_mean']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMOneLatPnn}}{{{m1_p99:.3f}}}",
+        f"\\newcommand{{\\EvalMOneLatPnnMs}}{{{m1_p99:.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMOneLatMax}}{{{m1_max:.3f}}}",
+        f"\\newcommand{{\\EvalMOneLatMaxMs}}{{{m1_max:.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMOneLatPsMax}}{{{m1_ps_max:.3f}}}",
         f"\\newcommand{{\\EvalMTwoHaltMeanS}}{{{m2['halt_to_reject_s_mean']:.6f}}}",
         f"\\newcommand{{\\EvalMTwoHaltStdS}}{{{m2['halt_to_reject_s_std']:.6f}}}",
@@ -249,10 +253,13 @@ def main() -> None:
         f"{1000.0 * m2.get('halt_to_reject_s_pooled_mean', m2['halt_to_reject_s_mean']):.3f}$\\pm$"
         f"{1000.0 * m2.get('halt_to_reject_s_pooled_std', m2['halt_to_reject_s_std']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoReport}}{{{fmt(1000.0 * m2.get('halt_to_reject_s_pooled_mean', m2['halt_to_reject_s_mean']), 1000.0 * m2.get('halt_to_reject_s_pooled_std', m2['halt_to_reject_s_std']), n2)}\\,ms}}",
-        f"\\newcommand{{\\EvalMTwoMed}}{{{1000.0 * m2.get('halt_to_reject_s_median', m2['halt_to_reject_s_mean']):.3f}}}",
+        f"\\newcommand{{\\EvalMTwoMed}}{{{1000.0 * m2.get('halt_to_reject_s_median', m2['halt_to_reject_s_mean']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoPtf}}{{{1000.0 * m2.get('halt_to_reject_s_p95', m2['halt_to_reject_s_mean']):.3f}}}",
+        f"\\newcommand{{\\EvalMTwoPtfMs}}{{{1000.0 * m2.get('halt_to_reject_s_p95', m2['halt_to_reject_s_mean']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoPnn}}{{{m2_p99_ms:.3f}}}",
+        f"\\newcommand{{\\EvalMTwoPnnMs}}{{{m2_p99_ms:.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoLatMax}}{{{m2_max_ms:.3f}}}",
+        f"\\newcommand{{\\EvalMTwoLatMaxMs}}{{{m2_max_ms:.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMThreePass}}{{{'detect' if m3['pass'] else 'fail'}}}",
         f"\\newcommand{{\\EvalMThreeN}}{{{n3}}}",
         f"\\newcommand{{\\EvalMFourRate}}{{{100.0 * m4['reject_rate']:.1f}\\%}}",

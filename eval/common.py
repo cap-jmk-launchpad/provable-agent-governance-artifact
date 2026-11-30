@@ -16,6 +16,7 @@ from typing import Any, Iterable
 REPO_ROOT = Path(__file__).resolve().parents[1]
 RESULTS_DIR = REPO_ROOT / "eval" / "results" / "raw"
 ENV_FILE = REPO_ROOT / "eval" / "results" / "environment.json"
+GATEWAY_ENV_FILE = REPO_ROOT / "gateway" / "results" / "raw" / "environment.json"
 RUN_META_FILE = REPO_ROOT / "eval" / "results" / "measure_run.json"
 DEFAULT_SEEDS = (11, 22, 33)
 TRIALS_M1_M2 = 30
@@ -144,10 +145,34 @@ def build_environment_record(*, extra: dict[str, Any] | None = None) -> dict[str
     return env
 
 
+def _gateway_finalize_extra() -> dict[str, Any]:
+    """OPA gateway metadata for environment.json (written at run finalize)."""
+    extra: dict[str, Any] = {
+        "metric": "gateway_m1_m4",
+        "policy": "gateway/policies/governance.rego",
+    }
+    opa = REPO_ROOT / "gateway" / ".bin" / "opa"
+    if opa.is_file():
+        extra["opa_bin"] = "gateway/.bin/opa"
+        try:
+            out = subprocess.check_output(
+                [str(opa), "version"], cwd=REPO_ROOT, text=True, stderr=subprocess.STDOUT
+            )
+            extra["opa_version"] = out.strip()
+        except (subprocess.CalledProcessError, OSError):
+            extra["opa_version"] = "unknown"
+    else:
+        extra["opa_bin"] = "gateway/.bin/opa (missing at finalize)"
+    return extra
+
+
 def finalize_measure_environment(*, extra: dict[str, Any] | None = None) -> dict[str, Any]:
     env = build_environment_record(extra=extra)
     ENV_FILE.parent.mkdir(parents=True, exist_ok=True)
     ENV_FILE.write_text(json.dumps(env, indent=2) + "\n", encoding="utf-8")
+    gw_env = build_environment_record(extra=_gateway_finalize_extra())
+    GATEWAY_ENV_FILE.parent.mkdir(parents=True, exist_ok=True)
+    GATEWAY_ENV_FILE.write_text(json.dumps(gw_env, indent=2) + "\n", encoding="utf-8")
     ctx = measure_run_context()
     ctx["finalized_at"] = env["recorded_at"]
     RUN_META_FILE.write_text(json.dumps(ctx, indent=2) + "\n", encoding="utf-8")
