@@ -96,6 +96,7 @@ def main() -> None:
     m3 = load("m3_audit")["summary"]
     m4 = load("m4_delegation")["summary"]
     m5 = load("m5_injection")["summary"]
+    r7 = load("r7_policy_check")["summary"]
     m1b = load("m1_baseline")["summary"]
     m2b = load("m2_baseline")["summary"]
     m4b = load("m4_baseline")["summary"]
@@ -153,6 +154,8 @@ def main() -> None:
         f"\\newcommand{{\\EvalMFiveDelta}}{{{fmt(m5['delta_mean'], m5['delta_std'], n5, digits=1)}}}",
         f"\\newcommand{{\\EvalMFivePass}}{{{'yes' if m5['pass'] else 'no'}}}",
         f"\\newcommand{{\\EvalMFiveSeeds}}{{{n5}}}",
+        f"\\newcommand{{\\EvalRSevenOpaTests}}{{{r7['opa_tests_passed']}}}",
+        f"\\newcommand{{\\EvalRSevenPass}}{{{'yes' if r7['pass'] else 'no'}}}",
         f"\\newcommand{{\\EvalMOneBaseSuccess}}{{{fmt(m1b['post_revoke_success_mean'], m1b['post_revoke_success_std'], m1b['n_trials'])}}}",
         f"\\newcommand{{\\EvalMOneBaseRate}}{{{100.0 * m1b['pass_bad_control_rate']:.1f}\\% post-revoke invoke OK}}",
         f"\\newcommand{{\\EvalMTwoBaseNoReject}}{{{100.0 * m2b['no_halt_reject_rate']:.1f}\\% no reject w/o halt}}",

@@ -1,11 +1,11 @@
 {
-  "recorded_at": "2026-11-30T12:51:34.539474+00:00",
+  "recorded_at": "2026-11-30T15:52:56.861785+00:00",
   "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
   "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
   "cpu_model": "Intel(R) Xeon(R) Processor",
   "cpu_cores": 4,
   "memory_gib": 15.63,
-  "repo_sha": "9abd498048c8ae862e9f7e04efb6cf5466135a86",
+  "repo_sha": "ba0b11b8ca84c71ea0ad90e7b845d7f8b016b2a5",
   "default_seeds": [
     11,
     22,
@@ -17,5 +17,6 @@
     "external_product_traces": "none",
     "rationale": "All reported metrics come from the generic control-plane stub, audit-viewer replay mock, and OPA gateway in this repository."
   },
-  "metric": "M1"
+  "metric": "M5",
+  "holdout_only": true
 }

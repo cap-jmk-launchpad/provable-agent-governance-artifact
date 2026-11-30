@@ -1,0 +1,34 @@
+{
+  "metric": "R7",
+  "opa_bin": "gateway/.bin/opa",
+  "policy_dir": "prototype/policy_examples",
+  "opa_test": {
+    "exit_code": 0,
+    "stderr": "",
+    "results": [
+      {
+        "name": "test_in_grant",
+        "package": "data.grant_deploy_test",
+        "fail": false
+      },
+      {
+        "name": "test_out_of_grant",
+        "package": "data.grant_deploy_test",
+        "fail": false
+      }
+    ],
+    "tests_passed": 2,
+    "tests_failed": 0,
+    "pass": true
+  },
+  "python_reference": {
+    "in_grant_ok": true,
+    "out_of_grant_rejected": true,
+    "pass": true
+  },
+  "summary": {
+    "opa_tests_passed": 2,
+    "opa_tests_failed": 0,
+    "pass": true
+  }
+}

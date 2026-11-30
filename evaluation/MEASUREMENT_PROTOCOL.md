@@ -8,7 +8,7 @@
 |-----------|------|--------------|
 | Control-plane stub | Grants, tokens, halt, delegation | R1--R3, R5--R6 |
 | Audit viewer replay | Independent chain verify | R5 |
-| Policy contract specimens | Pre-deploy grant containment | R7 |
+| Policy specimens (`opa test`) | Pre-deploy grant containment | R7 |
 | OPA gateway | M1/M4 out-of-process checks | R1, R3 |
 
 ## M1 — Revocation at invoke
@@ -36,4 +36,4 @@ Arm B must remain zero on the holdout corpus (`injection_sim.py`).
 1. Positive control: 100% allow on valid grants (`m1_positive.json`, `m4_positive.json`).
 2. Deny-all control: 0% allow rate (`m1_deny_all.json`, `m4_deny_all.json` / gateway deny-all policies).
 
-Reproduce: `make measure measure-positive-controls gateway-run generate && make drift`.
+Reproduce: `make measure measure-positive-controls gateway-run generate && make drift` (`measure` includes `measure-r7`).

@@ -4,6 +4,6 @@ Self-contained, in-memory primitives matching the paper's evaluation sketch. No 
 
 - `governance_stub.py` — grants, tokens, halt, audit hash chain
 - `audit_anchor.py` — signed anchor drills (reference)
-- `li_examples/` — contract-annotated capability policy specimens (syntax only)
+- `policy_examples/` — R7 Rego grant specimens and Python reference checker
 
 Full-stack integration beyond this stub is out of scope for the reported M1--M5 numbers. See `evaluation/MEASUREMENT_PROTOCOL.md`.

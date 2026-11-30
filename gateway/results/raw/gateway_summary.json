@@ -7,13 +7,13 @@
     33
   ],
   "environment": {
-    "recorded_at": "2026-11-30T12:51:41.532705+00:00",
+    "recorded_at": "2026-11-30T15:54:07.424455+00:00",
     "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
     "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
     "cpu_model": "Intel(R) Xeon(R) Processor",
     "cpu_cores": 4,
     "memory_gib": 15.63,
-    "repo_sha": "d00c597d92b1b75adf3129ad303e658776260c1c",
+    "repo_sha": "ba0b11b8ca84c71ea0ad90e7b845d7f8b016b2a5",
     "default_seeds": [
       11,
       22,
@@ -33,8 +33,8 @@
     ],
     "requests_until_fail_mean": 1.0,
     "requests_until_fail_std": 0.0,
-    "latency_ms_mean": 7.749624955529968,
-    "latency_ms_std": 0.43463255368710163,
+    "latency_ms_mean": 9.927860788918204,
+    "latency_ms_std": 0.9091904190199912,
     "pass_rate": 1.0,
     "pass": true,
     "pass_metric_only": true

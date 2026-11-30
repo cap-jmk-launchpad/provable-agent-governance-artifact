@@ -1,9 +1,8 @@
-# Provable governance: reproducibility artifact (v1.1.0)
+# Provable governance: reproducibility artifact (v1.2.0)
 
-Self-contained package for mock control-plane measurements (M1--M5), reference
-drills JSON, Lean~4 grant lemmas, OPA gateway checks, `li` B4 audit evidence
-(`evaluation/lic-b4/`), and prototype unit tests for *Provable Governance for
-Multi-Agent Systems* (JAIR submission).
+Self-contained package for mock control-plane measurements (M1--M5), R7 Rego policy checks,
+reference drills JSON, Lean~4 grant lemmas, OPA gateway checks, and prototype unit tests for
+*Provable Governance for Multi-Agent Systems* (JAIR submission).
 
 ## Licenses
 
@@ -27,11 +26,12 @@ make gateway-run          # OPA M1/M4 + positive/deny-all controls
 make measure-baselines    # negative-control baselines
 make measure-drills       # anchor + halt drill JSON (allow-repo-output)
 make measure-positive-controls
+make measure-r7           # opa test on prototype/policy_examples/
 make drift                # macros match committed JSON
 ```
 
 Regenerated LaTeX macros: `paper/generated/eval-macros.tex` via `eval/generate_macros.py`.
-Pass criteria: `evaluation/MEASUREMENT_PROTOCOL.md`; B4 lic notes: `evaluation/lic-b4/governance-negative-example-B4.md`.
+Pass criteria: `evaluation/MEASUREMENT_PROTOCOL.md`.
 
 ## Layout
 
@@ -39,14 +39,14 @@ Pass criteria: `evaluation/MEASUREMENT_PROTOCOL.md`; B4 lic notes: `evaluation/l
 |------|------|
 | `lean/` | Mechanised Mint/Delegate/Revoke/Halt/Audit model |
 | `gateway/` | `opa eval` gateway and `policies/*.rego` |
-| `evaluation/lic-b4/` | Maintainer-run lic evidence (commit `f577dd42`) |
+| `prototype/policy_examples/` | R7 Rego specimens + Python reference |
 | `eval/results/raw/` | Committed measurement JSON |
 
 ## Publication status
 
 Public repository: https://github.com/cap-jmk-launchpad/provable-agent-governance-artifact
 
-Release **v1.0.0** (manuscript cites `\ArtifactReleaseTag` until public **v1.1.0** bump).
+Release **v1.1.1** remains the manuscript pin until a new release is cut deliberately.
 
 ## Contact
 

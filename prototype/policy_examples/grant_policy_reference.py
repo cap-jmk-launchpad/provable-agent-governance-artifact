@@ -1,9 +1,8 @@
-"""Reference semantics for prototype/li_examples/*.li (no lic toolchain required)."""
+"""Reference semantics for R7 deploy grant containment (Python, mirrors Rego policy)."""
 
 from __future__ import annotations
 
-# Toy encoding shared with grant_inline_{ok,fail}.li
-GRANT_SCOPES = frozenset({(0, 0)})  # read mail
+GRANT_SCOPES = frozenset({(0, 0)})
 
 
 def grant_contains(tool: int, resource: int) -> bool:

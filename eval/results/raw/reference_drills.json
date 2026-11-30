@@ -1,6 +1,6 @@
 {
   "metric_id": "reference_drills",
-  "head_sha_measured": "3ac1705caed537b6d1110b7e632972700d4c1ece",
+  "head_sha_measured": "ba0b11b8ca84c71ea0ad90e7b845d7f8b016b2a5",
   "source": "eval/write_reference_drills.py",
   "source_inputs": [
     "audit_anchor_attacks.json",
@@ -66,14 +66,14 @@
       "n_trials": 9,
       "terminated_all": 9,
       "sigkill_escalation": "0/9",
-      "latency_ms_mean": 5.34,
-      "latency_ms_std": 0.03,
-      "latency_ms_min": 5.3,
-      "latency_ms_max": 5.41,
+      "latency_ms_mean": 5.61,
+      "latency_ms_std": 0.56,
+      "latency_ms_min": 5.34,
+      "latency_ms_max": 7.08,
       "per_seed_mean_ms": {
-        "11": 5.34,
-        "22": 5.32,
-        "33": 5.35
+        "11": 6.04,
+        "22": 5.41,
+        "33": 5.39
       },
       "note": null
     },
@@ -81,14 +81,14 @@
       "n_trials": 9,
       "terminated_all": 9,
       "sigkill_escalation": "0/9",
-      "latency_ms_mean": 1.31,
-      "latency_ms_std": 0.04,
-      "latency_ms_min": 1.26,
-      "latency_ms_max": 1.37,
+      "latency_ms_mean": 1.3,
+      "latency_ms_std": 0.07,
+      "latency_ms_min": 1.23,
+      "latency_ms_max": 1.45,
       "per_seed_mean_ms": {
-        "11": 1.32,
-        "22": 1.3,
-        "33": 1.31
+        "11": 1.29,
+        "22": 1.26,
+        "33": 1.34
       },
       "note": null
     },
@@ -96,14 +96,14 @@
       "n_trials": 9,
       "terminated_all": 9,
       "sigkill_escalation": "9/9",
-      "latency_ms_mean": 251.89,
-      "latency_ms_std": 0.43,
-      "latency_ms_min": 251.41,
-      "latency_ms_max": 252.4,
+      "latency_ms_mean": 252.12,
+      "latency_ms_std": 0.32,
+      "latency_ms_min": 251.62,
+      "latency_ms_max": 252.6,
       "per_seed_mean_ms": {
-        "11": 252.0,
-        "22": 251.77,
-        "33": 251.91
+        "11": 252.11,
+        "22": 252.31,
+        "33": 251.94
       },
       "note": null
     },
@@ -111,5 +111,5 @@
       "halt_os.json"
     ]
   },
-  "written_at": "2026-11-30T12:50:58.023411+00:00"
+  "written_at": "2026-11-30T15:53:46.899150+00:00"
 }
