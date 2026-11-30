@@ -46,7 +46,9 @@ Pass criteria: `evaluation/MEASUREMENT_PROTOCOL.md`.
 
 Public repository: https://github.com/cap-jmk-launchpad/provable-agent-governance-artifact
 
-Release **v1.1.1** remains the manuscript pin until a new release is cut deliberately.
+Release **v1.2.0** is the manuscript pin (new Zenodo version under the existing concept).
+
+Zenodo version DOI (pending mint): `10.5281/zenodo.24693663` — GitHub artifact release tag **v1.2.0** when published.
 
 ## Contact
 
