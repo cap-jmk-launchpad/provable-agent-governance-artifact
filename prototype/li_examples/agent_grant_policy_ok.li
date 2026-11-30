@@ -1,0 +1,33 @@
+# R7 specimen: policy requests must stay inside consent grant G.
+# Encoding: tool 0 = read, resource 0 = mail (toy MCP pair).
+# Syntax follows lic li-tests/contracts_verify/caller_requires_ok.li (mirror of GitLab li-langverse/lic).
+
+def grant_contains(tool: int, resource: int) -> bool
+  requires true
+  ensures result == ((tool == 0) and (resource == 0))
+  decreases 0
+=
+  return (tool == 0) and (resource == 0)
+
+def policy_allow(tool: int, resource: int) -> bool
+  requires grant_contains(tool, resource)
+  ensures result == true
+  decreases 0
+=
+  return true
+
+def deploy_agent(req_tool: int, req_resource: int) -> int
+  requires grant_contains(req_tool, req_resource)
+  ensures result == 0
+  decreases 0
+=
+  if policy_allow(req_tool, req_resource):
+    return 0
+  return 1
+
+def main() -> int
+  requires true
+  ensures result == 0
+  decreases 0
+=
+  return deploy_agent(0, 0)

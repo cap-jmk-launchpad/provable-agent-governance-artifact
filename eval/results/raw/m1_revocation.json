@@ -1,0 +1,562 @@
+{
+  "summary": {
+    "n_trials": 90,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "requests_until_fail_mean": 1.0,
+    "requests_until_fail_std": 0.0,
+    "latency_ms_mean": 0.0017741111133040654,
+    "latency_ms_std": 0.008178277280713152,
+    "latency_ms_p95": 0.001791500020772217,
+    "pass_rate": 1.0,
+    "target": "leq_1_request",
+    "pass": true
+  },
+  "trials": [
+    {
+      "seed": 11000,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.004495000001043081
+    },
+    {
+      "seed": 11001,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.002085000043734908
+    },
+    {
+      "seed": 11002,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0014560000272467732
+    },
+    {
+      "seed": 11003,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0009929999941959977
+    },
+    {
+      "seed": 11004,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0010089999996125698
+    },
+    {
+      "seed": 11005,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0010870000114664435
+    },
+    {
+      "seed": 11006,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007409999961964786
+    },
+    {
+      "seed": 11007,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000770999991800636
+    },
+    {
+      "seed": 11008,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000738999922759831
+    },
+    {
+      "seed": 11009,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008319999906234443
+    },
+    {
+      "seed": 11010,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007929999264888465
+    },
+    {
+      "seed": 11011,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008580000139772892
+    },
+    {
+      "seed": 11012,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008299999753944576
+    },
+    {
+      "seed": 11013,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0009380000410601497
+    },
+    {
+      "seed": 11014,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0006810000049881637
+    },
+    {
+      "seed": 11015,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008479999960400164
+    },
+    {
+      "seed": 11016,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007050000131130219
+    },
+    {
+      "seed": 11017,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007650000043213367
+    },
+    {
+      "seed": 11018,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007000000332482159
+    },
+    {
+      "seed": 11019,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.00076299998909235
+    },
+    {
+      "seed": 11020,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007510000141337514
+    },
+    {
+      "seed": 11021,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007580000092275441
+    },
+    {
+      "seed": 11022,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007489999406971037
+    },
+    {
+      "seed": 11023,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007719999994151294
+    },
+    {
+      "seed": 11024,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008369999704882503
+    },
+    {
+      "seed": 11025,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007570000016130507
+    },
+    {
+      "seed": 11026,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008770000422373414
+    },
+    {
+      "seed": 11027,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008640000014565885
+    },
+    {
+      "seed": 11028,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000910000002477318
+    },
+    {
+      "seed": 11029,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007979999645613134
+    },
+    {
+      "seed": 22000,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000784000032581389
+    },
+    {
+      "seed": 22001,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008169999928213656
+    },
+    {
+      "seed": 22002,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007810000097379088
+    },
+    {
+      "seed": 22003,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008410000009462237
+    },
+    {
+      "seed": 22004,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.002066000015474856
+    },
+    {
+      "seed": 22005,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008950000628829002
+    },
+    {
+      "seed": 22006,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008670000243000686
+    },
+    {
+      "seed": 22007,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007409999961964786
+    },
+    {
+      "seed": 22008,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0010139999794773757
+    },
+    {
+      "seed": 22009,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008380000363104045
+    },
+    {
+      "seed": 22010,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000847000046633184
+    },
+    {
+      "seed": 22011,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007310000364668667
+    },
+    {
+      "seed": 22012,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007200000109151006
+    },
+    {
+      "seed": 22013,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007960000075399876
+    },
+    {
+      "seed": 22014,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007530000293627381
+    },
+    {
+      "seed": 22015,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000788999954238534
+    },
+    {
+      "seed": 22016,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007240000413730741
+    },
+    {
+      "seed": 22017,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007719999994151294
+    },
+    {
+      "seed": 22018,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008980000275187194
+    },
+    {
+      "seed": 22019,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008510000188834965
+    },
+    {
+      "seed": 22020,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008280000183731318
+    },
+    {
+      "seed": 22021,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007979999645613134
+    },
+    {
+      "seed": 22022,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000783999974373728
+    },
+    {
+      "seed": 22023,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008770000422373414
+    },
+    {
+      "seed": 22024,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007789999945089221
+    },
+    {
+      "seed": 22025,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008870000019669533
+    },
+    {
+      "seed": 22026,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008689999813213944
+    },
+    {
+      "seed": 22027,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007730000652372837
+    },
+    {
+      "seed": 22028,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000783999974373728
+    },
+    {
+      "seed": 22029,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007150000310502946
+    },
+    {
+      "seed": 33000,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007770000374875963
+    },
+    {
+      "seed": 33001,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008270000107586384
+    },
+    {
+      "seed": 33002,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007009999244473875
+    },
+    {
+      "seed": 33003,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008540000417269766
+    },
+    {
+      "seed": 33004,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007730000070296228
+    },
+    {
+      "seed": 33005,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.001185000000987202
+    },
+    {
+      "seed": 33006,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0022799999569542706
+    },
+    {
+      "seed": 33007,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008720000623725355
+    },
+    {
+      "seed": 33008,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008740000193938613
+    },
+    {
+      "seed": 33009,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.07837499998277053
+    },
+    {
+      "seed": 33010,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008870000019669533
+    },
+    {
+      "seed": 33011,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008089999901130795
+    },
+    {
+      "seed": 33012,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008580000721849501
+    },
+    {
+      "seed": 33013,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007480000494979322
+    },
+    {
+      "seed": 33014,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008779999916441739
+    },
+    {
+      "seed": 33015,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008289999677799642
+    },
+    {
+      "seed": 33016,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007949999999254942
+    },
+    {
+      "seed": 33017,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008500000112690032
+    },
+    {
+      "seed": 33018,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000864999950863421
+    },
+    {
+      "seed": 33019,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0010569999576546252
+    },
+    {
+      "seed": 33020,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.000753000087570399
+    },
+    {
+      "seed": 33021,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007399999885819852
+    },
+    {
+      "seed": 33022,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008029999444261193
+    },
+    {
+      "seed": 33023,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007379999733529985
+    },
+    {
+      "seed": 33024,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008660000166855752
+    },
+    {
+      "seed": 33025,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007439999608322978
+    },
+    {
+      "seed": 33026,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0007219999679364264
+    },
+    {
+      "seed": 33027,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.0008350000134669244
+    },
+    {
+      "seed": 33028,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.00079699995694682
+    },
+    {
+      "seed": 33029,
+      "requests_until_fail": 1,
+      "passes_leq_one_request": true,
+      "latency_ms": 0.00079699995694682
+    }
+  ],
+  "metric_id": "m1_revocation",
+  "written_at": "2026-11-25T09:23:58.260714+00:00"
+}

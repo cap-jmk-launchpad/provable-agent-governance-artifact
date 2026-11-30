@@ -1,0 +1,88 @@
+{
+  "metric_id": "reference_drills",
+  "recorded_at": "2026-11-25",
+  "head_sha_measured": "ee4fed237a306a87e5af6d2af13c886e36f0ddec",
+  "source": "author measurement engine",
+  "anchor_attacks": {
+    "seeds": [11, 22, 33],
+    "operator_log_attacks": {
+      "truncate_tail": {
+        "hash_chain_only": "0/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      },
+      "rewrite_payload": {
+        "hash_chain_only": "3/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      },
+      "reorder_entries": {
+        "hash_chain_only": "3/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      },
+      "rehash_rewrite": {
+        "hash_chain_only": "0/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      }
+    },
+    "adversary_rewrites_unsigned_anchor": {
+      "operator_unsigned_anchor": "3/3",
+      "operator_signed_oob": "3/3",
+      "adversary_supplied_unsigned_anchor": "0/3"
+    },
+    "adversary_forge_signed_signature": {
+      "operator_unsigned_anchor": "3/3",
+      "operator_signed_oob": "3/3",
+      "bitflip_signed_oob": "3/3",
+      "note": "bit-flip invalidates operator signature; not evidence signing beats unsigned"
+    },
+    "adversary_signed_key_substitution": {
+      "signed_operator_oob_key": "3/3",
+      "signed_trusting_embedded_key_in_anchor": "0/3",
+      "unsigned_operator_tip": "3/3",
+      "unsigned_adversary_supplied_tip": "0/3"
+    },
+    "pristine_signed_oob_control_passes": "3/3",
+    "signing_claim": "Trust placement: one long-lived operator public key out-of-band; signatures detect no attack an out-of-band unsigned tip misses; trusting public_key_b64 inside the anchor gives no integrity"
+  },
+  "halt_os": {
+    "seeds": [11, 22, 33],
+    "trials_per_seed": 3,
+    "halt_grace_s": 0.25,
+    "accept_sigterm_poll_0_005": {
+      "n_trials": 9,
+      "terminated_all": 9,
+      "sigkill_escalation": "0/9",
+      "latency_ms_mean": 5.72,
+      "latency_ms_std": 0.56,
+      "latency_ms_min": 5.45,
+      "latency_ms_max": 7.2,
+      "per_seed_mean_ms": {"11": 6.13, "22": 5.52, "33": 5.53}
+    },
+    "accept_sigterm_poll_0_001": {
+      "n_trials": 9,
+      "terminated_all": 9,
+      "sigkill_escalation": "0/9",
+      "latency_ms_mean": 1.48,
+      "latency_ms_std": 0.07,
+      "latency_ms_min": 1.39,
+      "latency_ms_max": 1.56,
+      "per_seed_mean_ms": {"11": 1.44, "22": 1.49, "33": 1.49},
+      "note": "confirms earlier ~5.6 ms at 5 ms poll was poll-quantized"
+    },
+    "ignore_sigterm_poll_0_001": {
+      "n_trials": 9,
+      "terminated_all": 9,
+      "sigkill_escalation": "9/9",
+      "exit_code": -9,
+      "latency_ms_mean": 252.58,
+      "latency_ms_std": 0.78,
+      "repeat_latency_ms_mean": 253.0,
+      "repeat_latency_ms_std": 1.27,
+      "per_seed_mean_ms": {"11": 251.9, "22": 254.1, "33": 253.1},
+      "note": "dominated by configured grace_s=0.25 s plus ~2–3 ms kill poll"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-11-25T09:24:17.424838+00:00",
+  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+  "repo_sha": "3ad7982029e38309aeb3c8e0a5286b7670227a55",
+  "default_seeds": [
+    11,
+    22,
+    33
+  ],
+  "librebase": {
+    "repository": "https://github.com/librebase-official/librebase",
+    "governance_grant_api": "not_present_in_oss_tree",
+    "measurement_backend": "prototype.governance_stub",
+    "rationale": "OSS Librebase is lidb/Studio/MCP; agent grant/OBO/halt from the paper are exercised on the documented faithful mock pending product integration."
+  },
+  "metric": "M5",
+  "holdout_only": true
+}

@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "n_trials": 3,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "intact_pass_rate": 1.0,
+    "tamper_detect_rate": 1.0,
+    "pass_rate": 1.0,
+    "target": "detect_tamper",
+    "pass": true
+  },
+  "trials": [
+    {
+      "seed": 11,
+      "intact_verify": true,
+      "tamper_detected": true,
+      "pass": true
+    },
+    {
+      "seed": 22,
+      "intact_verify": true,
+      "tamper_detected": true,
+      "pass": true
+    },
+    {
+      "seed": 33,
+      "intact_verify": true,
+      "tamper_detected": true,
+      "pass": true
+    }
+  ],
+  "metric_id": "m3_audit",
+  "written_at": "2026-11-25T09:24:17.347586+00:00"
+}
