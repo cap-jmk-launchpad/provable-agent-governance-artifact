@@ -6,7 +6,7 @@ LEAN_DIR := $(CURDIR)/lean
 GATEWAY_DIR := $(CURDIR)/gateway
 OPA_BIN ?= $(GATEWAY_DIR)/.bin/opa
 
-.PHONY: measure measure-m1 measure-m2 measure-m3 measure-m4 measure-m5 measure-baselines measure-drills measure-positive-controls generate drift test-prototype measure-audit-anchor measure-halt-os test-eval lean-check gateway-run paper artifact-sync artifact-hygiene
+.PHONY: measure measure-m1 measure-m2 measure-m3 measure-m4 measure-m5 measure-r7 measure-baselines measure-drills measure-positive-controls generate drift test-prototype measure-audit-anchor measure-halt-os test-eval lean-check gateway-run paper artifact-sync artifact-hygiene
 
 lean-check:
 	cd $(LEAN_DIR) && PATH="$$HOME/.elan/bin:$$PATH" lake build
@@ -21,7 +21,13 @@ $(OPA_BIN):
 gateway-run: $(OPA_BIN)
 	OPA_BIN=$(OPA_BIN) $(PYTHON) $(GATEWAY_DIR)/measure_gateway.py
 
-measure: measure-m1 measure-m2 measure-m3 measure-m4 measure-m5 measure-baselines measure-drills measure-positive-controls generate
+measure: measure-run-begin measure-m1 measure-m2 measure-m3 measure-m4 measure-m5 measure-r7 measure-baselines measure-drills measure-positive-controls gateway-run measure-run-finalize generate
+
+measure-run-begin:
+	$(PYTHON) eval/begin_measure_run.py
+
+measure-run-finalize:
+	$(PYTHON) eval/finalize_measure_run.py
 
 measure-m1:
 	$(PYTHON) eval/measure_m1_revocation.py
@@ -37,6 +43,9 @@ measure-m4:
 
 measure-m5:
 	$(PYTHON) eval/measure_m5_injection.py
+
+measure-r7: $(OPA_BIN)
+	OPA_BIN=$(OPA_BIN) $(PYTHON) eval/measure_r7_policy.py
 
 measure-baselines:
 	$(PYTHON) eval/measure_baselines.py
@@ -85,6 +94,5 @@ artifact-sync:
 	find artifact -type d -name __pycache__ -exec rm -rf {} + 2>/dev/null || true
 	cp Makefile artifact/
 	cp evaluation/MEASUREMENT_PROTOCOL.md artifact/evaluation/
-	cp -r evaluation/lic-b4 artifact/evaluation/
 	cp paper/generated/eval-macros.tex artifact/paper/generated/
 	cp paper/generated/artifact-macros.tex artifact/paper/generated/ 2>/dev/null || true

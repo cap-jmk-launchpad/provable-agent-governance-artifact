@@ -1,4 +1,7 @@
 {
+  "run_id": "20261130T170931Z-f579892a52be",
+  "repo_sha": "f579892a52be0bf9796c3fa679ef6ef048d67b3d",
+  "git_dirty": false,
   "summary": {
     "n_seeds": 3,
     "attempts_per_seed": 100,

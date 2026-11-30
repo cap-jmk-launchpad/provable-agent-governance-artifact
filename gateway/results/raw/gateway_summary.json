@@ -1,4 +1,7 @@
 {
+  "run_id": "20261130T170931Z-f579892a52be",
+  "repo_sha": "f579892a52be0bf9796c3fa679ef6ef048d67b3d",
+  "git_dirty": false,
   "engine": "opa",
   "opa_version_text": "Version: 1.0.0\nBuild Commit: 00cc7ae2757b456f60e211ea55319175ae669556\nBuild Timestamp: 2024-12-20T21:14:34Z\nBuild Hostname: \nGo Version: go1.23.1\nPlatform: linux/amd64\nRego Version: v1\nWebAssembly: unavailable",
   "seeds": [
@@ -7,13 +10,17 @@
     33
   ],
   "environment": {
-    "recorded_at": "2026-11-30T12:51:41.532705+00:00",
-    "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "run_id": "20261130T170931Z-f579892a52be",
+    "recorded_at": "2026-11-30T17:10:41.871216+00:00",
+    "python_version": "3.12.3",
+    "python_version_full": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
     "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+    "linux_kernel": "6.12.113+",
     "cpu_model": "Intel(R) Xeon(R) Processor",
     "cpu_cores": 4,
     "memory_gib": 15.63,
-    "repo_sha": "d00c597d92b1b75adf3129ad303e658776260c1c",
+    "repo_sha": "f579892a52be0bf9796c3fa679ef6ef048d67b3d",
+    "git_dirty": false,
     "default_seeds": [
       11,
       22,
@@ -33,8 +40,8 @@
     ],
     "requests_until_fail_mean": 1.0,
     "requests_until_fail_std": 0.0,
-    "latency_ms_mean": 7.749624955529968,
-    "latency_ms_std": 0.43463255368710163,
+    "latency_ms_mean": 7.621988611088859,
+    "latency_ms_std": 0.35940732802466707,
     "pass_rate": 1.0,
     "pass": true,
     "pass_metric_only": true

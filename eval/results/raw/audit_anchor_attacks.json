@@ -385,5 +385,9 @@
       }
     }
   ],
-  "pristine_control_signed_oob": 3
+  "pristine_control_signed_oob": 3,
+  "run_id": "20261130T170931Z-f579892a52be",
+  "repo_sha": "f579892a52be0bf9796c3fa679ef6ef048d67b3d",
+  "git_dirty": false,
+  "written_at": "2026-11-30T17:10:32.574856+00:00"
 }

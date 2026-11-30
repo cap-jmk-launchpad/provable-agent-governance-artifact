@@ -1,4 +1,4 @@
-"""Obsevia-style independent audit-chain verification (viewer mock, not UI)."""
+"""Independent audit-chain verification (viewer mock, not a UI product)."""
 
 from __future__ import annotations
 

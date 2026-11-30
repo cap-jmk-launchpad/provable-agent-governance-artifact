@@ -15,7 +15,7 @@ from injection_sim import run_ab_trial
 
 
 def main() -> None:
-    record_environment(extra={"metric": "M5", "holdout_only": True})
+    record_environment(extra={"metric": "M5", "holdout_only": True}, write=False)
     per_seed = [run_ab_trial(seed, holdout_only=True) for seed in DEFAULT_SEEDS]
     arm_a = [float(x["arm_a_actions"]) for x in per_seed]
     arm_b = [float(x["arm_b_actions"]) for x in per_seed]

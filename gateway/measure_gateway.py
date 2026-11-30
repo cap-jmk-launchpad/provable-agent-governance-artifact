@@ -19,7 +19,13 @@ sys.path.insert(0, str(_REPO / "prototype"))
 sys.path.insert(0, str(_REPO / "eval"))
 sys.path.insert(0, str(_ROOT))
 
-from eval.common import DEFAULT_SEEDS, TRIALS_M4, mean_std as eval_mean_std, record_environment  # noqa: E402
+from eval.common import (  # noqa: E402
+    DEFAULT_SEEDS,
+    TRIALS_M4,
+    mean_std as eval_mean_std,
+    measure_run_context,
+    record_environment,
+)
 from governance_stub import OrganisationState, Scope, mint_token  # noqa: E402
 from opa_gateway import GatewayState, gateway_delegate, gateway_invoke, monotonic_ms, opa_version  # noqa: E402
 
@@ -184,12 +190,18 @@ def main() -> None:
         write=False,
     )
     RESULTS.mkdir(parents=True, exist_ok=True)
-    (RESULTS / "environment.json").write_text(json.dumps(env, indent=2) + "\n", encoding="utf-8")
+    ctx = measure_run_context()
+    stamp = {
+        "run_id": ctx.get("run_id", "unknown"),
+        "repo_sha": ctx.get("repo_sha", "unknown"),
+        "git_dirty": ctx.get("git_dirty", False),
+    }
     record = {
+        **stamp,
         "engine": "opa",
         "opa_version_text": opa_version(gs.opa_bin),
         "seeds": list(DEFAULT_SEEDS),
-        "environment": {k: v for k, v in env.items() if k != "librebase"},
+        "environment": {k: v for k, v in env.items() if k != "substrate_spot_check"},
     }
     m1_trials = []
     for seed in DEFAULT_SEEDS:
@@ -242,14 +254,24 @@ def main() -> None:
         "policy": "deny_all.rego",
         "pass": summarise_allow(m1_deny)["pass"] and summarise_allow(m4_deny)["pass"],
     }
+    m1 = {**stamp, **m1}
+    m4 = {**stamp, **m4}
     (RESULTS / "m1_gateway.json").write_text(json.dumps(m1, indent=2) + "\n", encoding="utf-8")
     (RESULTS / "m4_gateway.json").write_text(json.dumps(m4, indent=2) + "\n", encoding="utf-8")
     (RESULTS / "gateway_positive_controls.json").write_text(
-        json.dumps({"summary": pos_summary, "m1_trials": m1_pos, "m4_batches": m4_pos}, indent=2) + "\n",
+        json.dumps(
+            {**stamp, "summary": pos_summary, "m1_trials": m1_pos, "m4_batches": m4_pos},
+            indent=2,
+        )
+        + "\n",
         encoding="utf-8",
     )
     (RESULTS / "gateway_deny_all_controls.json").write_text(
-        json.dumps({"summary": deny_summary, "m1_trials": m1_deny, "m4_batches": m4_deny}, indent=2) + "\n",
+        json.dumps(
+            {**stamp, "summary": deny_summary, "m1_trials": m1_deny, "m4_batches": m4_deny},
+            indent=2,
+        )
+        + "\n",
         encoding="utf-8",
     )
     m1["summary"]["pass_metric_only"] = m1["summary"]["pass"]

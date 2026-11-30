@@ -1,21 +1,24 @@
 {
-  "recorded_at": "2026-11-30T12:51:34.539474+00:00",
-  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "run_id": "20261130T170931Z-f579892a52be",
+  "recorded_at": "2026-11-30T17:10:49.980501+00:00",
+  "python_version": "3.12.3",
+  "python_version_full": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
   "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+  "linux_kernel": "6.12.113+",
   "cpu_model": "Intel(R) Xeon(R) Processor",
   "cpu_cores": 4,
   "memory_gib": 15.63,
-  "repo_sha": "9abd498048c8ae862e9f7e04efb6cf5466135a86",
+  "repo_sha": "f579892a52be0bf9796c3fa679ef6ef048d67b3d",
+  "git_dirty": false,
   "default_seeds": [
     11,
     22,
     33
   ],
-  "librebase": {
-    "repository": "https://github.com/librebase-official/librebase",
-    "governance_grant_api": "not_present_in_oss_tree",
+  "substrate_spot_check": {
     "measurement_backend": "prototype.governance_stub",
-    "rationale": "OSS Librebase is lidb/Studio/MCP; agent grant/OBO/halt from the paper are exercised on the documented faithful mock pending product integration."
-  },
-  "metric": "M1"
+    "gateway_backend": "gateway.measure_gateway (OPA 1.0.0)",
+    "external_product_traces": "none",
+    "rationale": "All reported metrics come from the generic control-plane stub, audit-viewer replay mock, and OPA gateway in this repository."
+  }
 }
