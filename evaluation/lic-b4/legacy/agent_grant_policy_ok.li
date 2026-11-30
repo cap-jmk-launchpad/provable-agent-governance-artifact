@@ -1,5 +1,6 @@
-# Negative specimen: deploy outside grant G must fail verification.
-# Mirrors lic li-tests/contracts_verify/caller_requires_fail.li (tool=1 write not in G).
+# R7 specimen: policy requests must stay inside consent grant G.
+# Encoding: tool 0 = read, resource 0 = mail (toy MCP pair).
+# Syntax follows lic li-tests/contracts_verify/caller_requires_ok.li (mirror of GitLab li-langverse/lic).
 
 def grant_contains(tool: int, resource: int) -> bool
   requires true
@@ -26,7 +27,7 @@ def deploy_agent(req_tool: int, req_resource: int) -> int
 
 def main() -> int
   requires true
-  ensures result == 1
+  ensures result == 0
   decreases 0
 =
-  return deploy_agent(1, 0)
+  return deploy_agent(0, 0)

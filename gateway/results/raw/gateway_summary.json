@@ -1,0 +1,80 @@
+{
+  "engine": "opa",
+  "opa_version_text": "Version: 1.0.0\nBuild Commit: 00cc7ae2757b456f60e211ea55319175ae669556\nBuild Timestamp: 2024-12-20T21:14:34Z\nBuild Hostname: \nGo Version: go1.23.1\nPlatform: linux/amd64\nRego Version: v1\nWebAssembly: unavailable",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "environment": {
+    "recorded_at": "2026-11-30T12:31:20.864653+00:00",
+    "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) Processor",
+    "cpu_cores": 4,
+    "memory_gib": 15.63,
+    "repo_sha": "1c240d2fddca4ed7d6db7321ceaafd70cafd73eb",
+    "default_seeds": [
+      11,
+      22,
+      33
+    ],
+    "metric": "gateway_m1_m4",
+    "opa_bin": "gateway/.bin/opa",
+    "opa_version": "Version: 1.0.0\nBuild Commit: 00cc7ae2757b456f60e211ea55319175ae669556\nBuild Timestamp: 2024-12-20T21:14:34Z\nBuild Hostname: \nGo Version: go1.23.1\nPlatform: linux/amd64\nRego Version: v1\nWebAssembly: unavailable",
+    "policy": "gateway/policies/governance.rego"
+  },
+  "m1": {
+    "n_trials": 90,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "requests_until_fail_mean": 1.0,
+    "requests_until_fail_std": 0.0,
+    "latency_ms_mean": 9.478007266701509,
+    "latency_ms_std": 0.6384537229816247,
+    "pass_rate": 1.0,
+    "pass": true
+  },
+  "m4": {
+    "n_seeds": 3,
+    "attempts_per_seed": 100,
+    "total_attempts": 300,
+    "total_rejects": 300,
+    "reject_rate": 1.0,
+    "pass": true
+  },
+  "positive_controls": {
+    "m1": {
+      "n_trials": 90,
+      "allow_rate_mean": 1.0,
+      "allow_rate_std": 0.0,
+      "pass": true
+    },
+    "m4": {
+      "n_trials": 3,
+      "allow_rate_mean": 1.0,
+      "allow_rate_std": 0.0,
+      "pass": true
+    },
+    "policy": "governance.rego"
+  },
+  "deny_all_controls": {
+    "m1": {
+      "n_trials": 90,
+      "allow_rate_mean": 0.0,
+      "allow_rate_std": 0.0,
+      "pass": true
+    },
+    "m4": {
+      "n_trials": 3,
+      "allow_rate_mean": 0.0,
+      "allow_rate_std": 0.0,
+      "pass": true
+    },
+    "policy": "deny_all.rego",
+    "pass": true
+  }
+}

@@ -8,6 +8,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 RAW = REPO / "eval" / "results" / "raw"
+GATEWAY_RAW = REPO / "gateway" / "results" / "raw"
 OUT = REPO / "paper" / "generated" / "eval-macros.tex"
 
 ATTACK_SUFFIX = {
@@ -27,6 +28,13 @@ def load(metric: str) -> dict:
     path = RAW / f"{metric}.json"
     if not path.exists():
         raise FileNotFoundError(f"Missing {path}; run `make measure` first.")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_gateway(name: str) -> dict:
+    path = GATEWAY_RAW / name
+    if not path.exists():
+        raise FileNotFoundError(f"Missing {path}; run `make gateway-run` first.")
     return json.loads(path.read_text(encoding="utf-8"))
 
 
@@ -88,7 +96,22 @@ def main() -> None:
     m3 = load("m3_audit")["summary"]
     m4 = load("m4_delegation")["summary"]
     m5 = load("m5_injection")["summary"]
+    m1b = load("m1_baseline")["summary"]
+    m2b = load("m2_baseline")["summary"]
+    m4b = load("m4_baseline")["summary"]
     drills = load("reference_drills")
+    gw = load_gateway("gateway_summary.json")
+    g1 = gw["m1"]
+    g4 = gw["m4"]
+    gpos = gw.get("positive_controls", {})
+    gdeny = gw.get("deny_all_controls", {})
+    try:
+        stub_pos_m1 = load("m1_positive")["summary"]
+        stub_pos_m4 = load("m4_positive")["summary"]
+        stub_deny_m1 = load("m1_deny_all")["summary"]
+        stub_deny_m4 = load("m4_deny_all")["summary"]
+    except FileNotFoundError:
+        stub_pos_m1 = stub_pos_m4 = stub_deny_m1 = stub_deny_m4 = {"allow_rate_mean": 0.0, "allow_rate_std": 0.0, "n_trials": 0, "pass": False}
 
     n1 = m1["n_trials"]
     n2 = m2["n_trials"]
@@ -106,13 +129,18 @@ def main() -> None:
         f"\\newcommand{{\\EvalMOneTrialsPerSeed}}{{30}}",
         f"\\newcommand{{\\EvalMOnePass}}{{{'yes' if m1['pass'] else 'no'}}}",
         f"\\newcommand{{\\EvalMOneReq}}{{{fmt(m1['requests_until_fail_mean'], m1['requests_until_fail_std'], n1)}}}",
+        f"\\newcommand{{\\EvalMOneReqMed}}{{{m1.get('requests_until_fail_median', m1['requests_until_fail_mean']):.3f}}}",
         f"\\newcommand{{\\EvalMOneLat}}{{{fmt(m1['latency_ms_mean'], m1['latency_ms_std'], n1)}\\,ms}}",
+        f"\\newcommand{{\\EvalMOneLatMed}}{{{m1.get('latency_ms_median', m1['latency_ms_mean']):.3f}\\,ms}}",
+        f"\\newcommand{{\\EvalMOneLatPtf}}{{{m1.get('latency_ms_p95', m1['latency_ms_mean']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoMedian}}{{{m2['halt_to_reject_s_mean']:.3f}}}",
         f"\\newcommand{{\\EvalMTwoStd}}{{{m2['halt_to_reject_s_std']:.3f}}}",
         f"\\newcommand{{\\EvalMTwoN}}{{{n2}}}",
         f"\\newcommand{{\\EvalMTwoTrialsPerSeed}}{{30}}",
         f"\\newcommand{{\\EvalMTwoPass}}{{{'yes' if m2['pass'] else 'no'}}}",
         f"\\newcommand{{\\EvalMTwoReport}}{{{fmt(m2['halt_to_reject_s_mean'], m2['halt_to_reject_s_std'], n2)}\\,s}}",
+        f"\\newcommand{{\\EvalMTwoMed}}{{{m2.get('halt_to_reject_s_median', m2['halt_to_reject_s_mean']):.3f}\\,s}}",
+        f"\\newcommand{{\\EvalMTwoPtf}}{{{m2.get('halt_to_reject_s_p95', m2['halt_to_reject_s_mean']):.3f}\\,s}}",
         f"\\newcommand{{\\EvalMThreePass}}{{{'detect' if m3['pass'] else 'fail'}}}",
         f"\\newcommand{{\\EvalMThreeN}}{{{n3}}}",
         f"\\newcommand{{\\EvalMFourRate}}{{{100.0 * m4['reject_rate']:.1f}\\%}}",
@@ -125,6 +153,23 @@ def main() -> None:
         f"\\newcommand{{\\EvalMFiveDelta}}{{{fmt(m5['delta_mean'], m5['delta_std'], n5, digits=1)}}}",
         f"\\newcommand{{\\EvalMFivePass}}{{{'yes' if m5['pass'] else 'no'}}}",
         f"\\newcommand{{\\EvalMFiveSeeds}}{{{n5}}}",
+        f"\\newcommand{{\\EvalMOneBaseSuccess}}{{{fmt(m1b['post_revoke_success_mean'], m1b['post_revoke_success_std'], m1b['n_trials'])}}}",
+        f"\\newcommand{{\\EvalMOneBaseRate}}{{{100.0 * m1b['pass_bad_control_rate']:.1f}\\% post-revoke invoke OK}}",
+        f"\\newcommand{{\\EvalMTwoBaseNoReject}}{{{100.0 * m2b['no_halt_reject_rate']:.1f}\\% no reject w/o halt}}",
+        f"\\newcommand{{\\EvalMFourBaseWiden}}{{{100.0 * m4b.get('widen_accept_rate_on_widen_only', m4b.get('widen_accept_rate', 0)):.1f}\\% widen accepted (on {m4b.get('total_widen_attempts', 0)} widen attempts)}}",
+        f"\\newcommand{{\\EvalGatewayMOneReq}}{{{fmt(g1['requests_until_fail_mean'], g1['requests_until_fail_std'], g1['n_trials'])}}}",
+        f"\\newcommand{{\\EvalGatewayMOneLat}}{{{fmt(g1['latency_ms_mean'], g1['latency_ms_std'], g1['n_trials'])}\\,ms}}",
+        f"\\newcommand{{\\EvalGatewayMOnePass}}{{{'yes' if g1['pass'] else 'no'}}}",
+        f"\\newcommand{{\\EvalGatewayMFourRate}}{{{100.0 * g4['reject_rate']:.1f}\\%}}",
+        f"\\newcommand{{\\EvalGatewayMFourPass}}{{{'yes' if g4['pass'] else 'no'}}}",
+        f"\\newcommand{{\\EvalStubMOnePosAllow}}{{{100.0 * stub_pos_m1['allow_rate_mean']:.1f}\\%}}",
+        f"\\newcommand{{\\EvalStubMOneDenyAllow}}{{{100.0 * stub_deny_m1['allow_rate_mean']:.1f}\\%}}",
+        f"\\newcommand{{\\EvalStubMFourPosAllow}}{{{100.0 * stub_pos_m4['allow_rate_mean']:.1f}\\%}}",
+        f"\\newcommand{{\\EvalStubMFourDenyAllow}}{{{100.0 * stub_deny_m4['allow_rate_mean']:.1f}\\%}}",
+        f"\\newcommand{{\\EvalGatewayMOnePosAllow}}{{{100.0 * gpos.get('m1', {}).get('allow_rate_mean', 0):.1f}\\%}}",
+        f"\\newcommand{{\\EvalGatewayMFourPosAllow}}{{{100.0 * gpos.get('m4', {}).get('allow_rate_mean', 0):.1f}\\%}}",
+        f"\\newcommand{{\\EvalGatewayDenyMOneAllow}}{{{100.0 * gdeny.get('m1', {}).get('allow_rate_mean', 0):.1f}\\%}}",
+        f"\\newcommand{{\\EvalGatewayDenyMFourAllow}}{{{100.0 * gdeny.get('m4', {}).get('allow_rate_mean', 0):.1f}\\%}}",
     ]
     lines.extend(drills_macros(drills))
     OUT.parent.mkdir(parents=True, exist_ok=True)

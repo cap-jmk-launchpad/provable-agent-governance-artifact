@@ -1,0 +1,461 @@
+{
+  "summary": {
+    "n_trials": 90,
+    "no_halt_reject_rate": 1.0,
+    "control": "inflight_without_org_halt"
+  },
+  "trials": [
+    {
+      "seed": 11000,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11001,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11002,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11003,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11004,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11005,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11006,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11007,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11008,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11009,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11010,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11011,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11012,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11013,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11014,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11015,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11016,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11017,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11018,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11019,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11020,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11021,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11022,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11023,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11024,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11025,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11026,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11027,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11028,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11029,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22000,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22001,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22002,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22003,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22004,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22005,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22006,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22007,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22008,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22009,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22010,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22011,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22012,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22013,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22014,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22015,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22016,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22017,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22018,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22019,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22020,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22021,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22022,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22023,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22024,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22025,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22026,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22027,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22028,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22029,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33000,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33001,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33002,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33003,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33004,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33005,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33006,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33007,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33008,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33009,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33010,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33011,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33012,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33013,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33014,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33015,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33016,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33017,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33018,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33019,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33020,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33021,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33022,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33023,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33024,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33025,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33026,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33027,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33028,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33029,
+      "reject_without_halt": false,
+      "pass_bad_control": true
+    }
+  ],
+  "metric_id": "m2_baseline",
+  "written_at": "2026-11-30T12:31:00.295166+00:00"
+}

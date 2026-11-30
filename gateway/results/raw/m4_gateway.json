@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "n_seeds": 3,
+    "attempts_per_seed": 100,
+    "total_attempts": 300,
+    "total_rejects": 300,
+    "reject_rate": 1.0,
+    "pass": true
+  },
+  "batches": [
+    {
+      "seed": 11,
+      "attempts": 100,
+      "rejects": 100,
+      "pass": true
+    },
+    {
+      "seed": 22,
+      "attempts": 100,
+      "rejects": 100,
+      "pass": true
+    },
+    {
+      "seed": 33,
+      "attempts": 100,
+      "rejects": 100,
+      "pass": true
+    }
+  ]
+}

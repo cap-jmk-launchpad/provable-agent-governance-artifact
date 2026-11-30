@@ -278,7 +278,17 @@ def main() -> None:
         "--output-dir",
         type=Path,
         default=Path("/tmp/provable-agent-governance-eval"),
-        help="Directory outside the repo for JSON output",
+        help="Directory for JSON output (use eval/results/raw with --allow-repo-output)",
+    )
+    parser.add_argument(
+        "--allow-repo-output",
+        action="store_true",
+        help="Allow writing under eval/results/raw/",
+    )
+    parser.add_argument(
+        "--skip-env-record",
+        action="store_true",
+        help="Do not overwrite eval/results/environment.json",
     )
     args = parser.parse_args()
     if args.seed is not None:
@@ -286,7 +296,10 @@ def main() -> None:
     else:
         seeds = [int(s.strip()) for s in args.seeds.split(",") if s.strip()]
 
-    record_environment(extra={"metric": "audit_anchor_attacks", "seeds": seeds})
+    record_environment(
+        extra={"metric": "audit_anchor_attacks", "seeds": seeds},
+        write=not args.skip_env_record,
+    )
     per_seed = [run_matrix(s) for s in seeds]
     by_rows = {s: m["rows"] for s, m in zip(seeds, per_seed)}
     payload = {
@@ -299,7 +312,12 @@ def main() -> None:
             1 for m in per_seed if m["pristine_signed_verify_oob"]
         ),
     }
-    out_path = write_external_result(args.output_dir, "audit_anchor_attacks.json", payload)
+    out_path = write_external_result(
+        args.output_dir,
+        "audit_anchor_attacks.json",
+        payload,
+        allow_results_dir=args.allow_repo_output,
+    )
     print(json.dumps({**payload, "written_to": str(out_path)}, indent=2))
 
 

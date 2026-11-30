@@ -36,6 +36,7 @@ def main() -> None:
     lats = [t["halt_to_reject_s"] for t in trials if t["reject_observed"]]
     mu, sd, n = mean_std(lats)
     p95 = percentile(sorted(lats), 95)
+    med = percentile(sorted(lats), 50)
     pass_rate = sum(1 for t in trials if t["pass_leq_10s"]) / len(trials)
 
     summary = {
@@ -44,6 +45,7 @@ def main() -> None:
         "halt_to_reject_s_mean": mu,
         "halt_to_reject_s_std": sd,
         "halt_to_reject_s_p95": p95,
+        "halt_to_reject_s_median": med,
         "pass_rate": pass_rate,
         "target": "leq_10s",
         "pass": pass_rate == 1.0 and p95 <= 10.0,

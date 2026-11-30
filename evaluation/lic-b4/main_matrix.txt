@@ -1,0 +1,80 @@
+=== main check fail
+exit=0
+=== main verify fail
+verify: procs=4 mir_fns=4 requires=4 ensures=4 prob_ensures=0 decreases=4 invariant=0 witnessed_ensures=2 mir_return_linked=1 mir_parallel_disjoint=0 mir_parallel_disjoint_aligned=0 mir_parallel_proc=0 mir_parallel_host_lowering=0 mir_vectorized_proc=0 mir_cpu_def=0 mir_gpu_def=0 mir_gpu_multi_devic
+exit=0
+=== main verify --strict-lean fail
+verify: procs=4 mir_fns=4 requires=4 ensures=4 prob_ensures=0 decreases=4 invariant=0 witnessed_ensures=2 mir_return_linked=1 mir_parallel_disjoint=0 mir_parallel_disjoint_aligned=0 mir_parallel_proc=0 mir_parallel_host_lowering=0 mir_vectorized_proc=0 mir_cpu_def=0 mir_gpu_def=0 mir_gpu_multi_devic
+verify: open_vc_goals=4
+verify: strict-lean failed (4 open obligations)
+exit=1
+=== main build --build-dir=evaluation/lic-b4/bdmain_fail -o /tmp/m_fail fail
+lic build: 4 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bdmain_fail/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1
+=== main build --allow-open-vc --no-lean-verify -o /tmp/mu_fail fail
+lic build: warning - Lean verify skipped (--no-lean-verify)
+
+################################################################
+##  UNVERIFIED BUILD                                          ##
+##  --allow-open-vc + --no-lean-verify: contracts NOT proved. ##
+##  Open proof obligations were accepted and Lean was skipped.##
+##  Do not ship or benchmark this artifact as verified Li.    ##
+################################################################
+
+build ok -> /tmp/mu_fail
+exit=0
+=== main build --allow-open-vc -o /tmp/mo_fail fail
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ../../build/generated/AutoVC.lean:43:68: Variable name `req_resource` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _req_resource
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (7 jobs).
+lean: typechecking + axiom audit of generated AutoVC (<LIC_CHECKOUT>/build/generated/AutoVC.lean, nosorry)
+check-autovc-axioms: ok (nosorry, 22 AutoVC declarations, kernel re-checked)
+build ok -> /tmp/mo_fail
+exit=0
+=== main check ok
+exit=0
+=== main verify ok
+verify: procs=4 mir_fns=4 requires=4 ensures=4 prob_ensures=0 decreases=4 invariant=0 witnessed_ensures=2 mir_return_linked=1 mir_parallel_disjoint=0 mir_parallel_disjoint_aligned=0 mir_parallel_proc=0 mir_parallel_host_lowering=0 mir_vectorized_proc=0 mir_cpu_def=0 mir_gpu_def=0 mir_gpu_multi_devic
+exit=0
+=== main verify --strict-lean ok
+verify: procs=4 mir_fns=4 requires=4 ensures=4 prob_ensures=0 decreases=4 invariant=0 witnessed_ensures=2 mir_return_linked=1 mir_parallel_disjoint=0 mir_parallel_disjoint_aligned=0 mir_parallel_proc=0 mir_parallel_host_lowering=0 mir_vectorized_proc=0 mir_cpu_def=0 mir_gpu_def=0 mir_gpu_multi_devic
+verify: open_vc_goals=3
+verify: strict-lean failed (3 open obligations)
+exit=1
+=== main build --build-dir=evaluation/lic-b4/bdmain_ok -o /tmp/m_ok ok
+lic build: 3 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bdmain_ok/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1
+=== main build --allow-open-vc --no-lean-verify -o /tmp/mu_ok ok
+lic build: warning - Lean verify skipped (--no-lean-verify)
+
+################################################################
+##  UNVERIFIED BUILD                                          ##
+##  --allow-open-vc + --no-lean-verify: contracts NOT proved. ##
+##  Open proof obligations were accepted and Lean was skipped.##
+##  Do not ship or benchmark this artifact as verified Li.    ##
+################################################################
+
+build ok -> /tmp/mu_ok
+exit=0
+=== main build --allow-open-vc -o /tmp/mo_ok ok
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ../../build/generated/AutoVC.lean:52:23: Variable name `result` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _result
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (7 jobs).
+lean: typechecking + axiom audit of generated AutoVC (<LIC_CHECKOUT>/build/generated/AutoVC.lean, nosorry)
+check-autovc-axioms: ok (nosorry, 23 AutoVC declarations, kernel re-checked)
+build ok -> /tmp/mo_ok
+exit=0

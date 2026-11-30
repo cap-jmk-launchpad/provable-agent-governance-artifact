@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "n_seeds": 3,
+    "total_widen_accepted": 250,
+    "total_widen_attempts": 250,
+    "total_attempts": 300,
+    "widen_accept_rate_on_widen_only": 1.0,
+    "control": "delegate_without_subset_check"
+  },
+  "batches": [
+    {
+      "seed": 11,
+      "attempts": 100,
+      "widen_attempts": 79,
+      "widens_accepted": 79,
+      "widen_accept_rate": 1.0,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22,
+      "attempts": 100,
+      "widen_attempts": 85,
+      "widens_accepted": 85,
+      "widen_accept_rate": 1.0,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33,
+      "attempts": 100,
+      "widen_attempts": 86,
+      "widens_accepted": 86,
+      "widen_accept_rate": 1.0,
+      "pass_bad_control": true
+    }
+  ],
+  "metric_id": "m4_baseline",
+  "written_at": "2026-11-30T12:31:00.296288+00:00"
+}

@@ -1,0 +1,30 @@
+=== main default build grant_inline_ok
+warning: Discharge.lean:521:5: Variable name `hs` is not explicitly referenced.
+warning: Discharge.lean:521:23: Variable name `ht` is not explicitly referenced.
+warning: Discharge.lean:712:14: `List.getElem!_inj` has been deprecated: Use `List.Nodup.getElem!_inj` instead
+  List.N̲o̲d̲u̲p̲.̲getElem!_inj
+Build completed successfully (5 jobs).
+lean: typechecking + axiom audit of generated AutoVC (evaluation/lic-b4/bd_grant_inline_ok/generated/AutoVC.lean, nosorry)
+check-autovc-axioms: ok (nosorry, 16 AutoVC declarations, kernel re-checked)
+build ok -> /tmp/p_grant_inline_ok
+exit=0
+=== main default build grant_inline_fail
+lic build: 1 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bd_grant_inline_fail/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1
+=== main default build probe_vacuous_hyp
+lic build: 1 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bd_probe_vacuous_hyp/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1
+=== main default build probe_hyp2
+lic build: 1 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bd_probe_hyp2/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1
+=== main default build probe_hyp3
+lic build: 1 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bd_probe_hyp3/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1
+=== main default build probe_hyp4
+lic build: 1 proof obligation(s) still need a Lean proof (see evaluation/lic-b4/bd_probe_hyp4/generated/AutoVC.lean)
+hint: a `requires` or `ensures` on your code created a goal the compiler could not close automatically - prove it in Lean, simplify the contract, or pass --allow-open-vc only for documented dev/tests
+exit=1

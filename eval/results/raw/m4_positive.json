@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "n_trials": 3,
+    "allow_rate_mean": 1.0,
+    "allow_rate_std": 0.0,
+    "pass": true,
+    "n_seeds": 3
+  },
+  "batches": [
+    {
+      "seed": 11,
+      "attempts": 30,
+      "allows": 30,
+      "allow_rate": 1.0,
+      "pass": true
+    },
+    {
+      "seed": 22,
+      "attempts": 30,
+      "allows": 30,
+      "allow_rate": 1.0,
+      "pass": true
+    },
+    {
+      "seed": 33,
+      "attempts": 30,
+      "allows": 30,
+      "allow_rate": 1.0,
+      "pass": true
+    }
+  ],
+  "metric_id": "m4_positive",
+  "written_at": "2026-11-30T12:30:19.605551+00:00"
+}

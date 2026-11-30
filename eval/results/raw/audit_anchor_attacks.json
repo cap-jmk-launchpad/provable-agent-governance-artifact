@@ -1,0 +1,389 @@
+{
+  "metric_id": "audit_anchor_attacks",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "per_seed": [
+    {
+      "seed": 11,
+      "attacks": [
+        "truncate_tail",
+        "rewrite_payload",
+        "reorder_entries",
+        "rehash_rewrite",
+        "adversary_rewrites_unsigned_anchor",
+        "adversary_forge_signed_signature",
+        "adversary_signed_key_substitution"
+      ],
+      "rows": [
+        {
+          "attack": "truncate_tail",
+          "verify_passed": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "rewrite_payload",
+          "verify_passed": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "reorder_entries",
+          "verify_passed": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "rehash_rewrite",
+          "verify_passed": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "adversary_rewrites_unsigned_anchor",
+          "attack_detected": {
+            "operator_unsigned_anchor": true,
+            "operator_signed_oob": true,
+            "adversary_supplied_unsigned_anchor": false
+          }
+        },
+        {
+          "attack": "adversary_forge_signed_signature",
+          "attack_detected": {
+            "operator_unsigned_anchor": true,
+            "operator_signed_oob": true,
+            "bitflip_signed_oob": true
+          },
+          "note": "bitflip is not comparable to key substitution"
+        },
+        {
+          "attack": "adversary_signed_key_substitution",
+          "attack_detected": {
+            "signed_operator_oob_key": true,
+            "signed_trusting_embedded_key_in_anchor": false,
+            "unsigned_operator_tip": true,
+            "unsigned_adversary_supplied_tip": false
+          }
+        }
+      ],
+      "operator_public_key_b64": "GQT1ePD/uvg3fnlE4K0P9ceABhE8O2aSekJVgzTTeNw=",
+      "pristine_signed_verify_oob": true
+    },
+    {
+      "seed": 22,
+      "attacks": [
+        "truncate_tail",
+        "rewrite_payload",
+        "reorder_entries",
+        "rehash_rewrite",
+        "adversary_rewrites_unsigned_anchor",
+        "adversary_forge_signed_signature",
+        "adversary_signed_key_substitution"
+      ],
+      "rows": [
+        {
+          "attack": "truncate_tail",
+          "verify_passed": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "rewrite_payload",
+          "verify_passed": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "reorder_entries",
+          "verify_passed": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "rehash_rewrite",
+          "verify_passed": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "adversary_rewrites_unsigned_anchor",
+          "attack_detected": {
+            "operator_unsigned_anchor": true,
+            "operator_signed_oob": true,
+            "adversary_supplied_unsigned_anchor": false
+          }
+        },
+        {
+          "attack": "adversary_forge_signed_signature",
+          "attack_detected": {
+            "operator_unsigned_anchor": true,
+            "operator_signed_oob": true,
+            "bitflip_signed_oob": true
+          },
+          "note": "bitflip is not comparable to key substitution"
+        },
+        {
+          "attack": "adversary_signed_key_substitution",
+          "attack_detected": {
+            "signed_operator_oob_key": true,
+            "signed_trusting_embedded_key_in_anchor": false,
+            "unsigned_operator_tip": true,
+            "unsigned_adversary_supplied_tip": false
+          }
+        }
+      ],
+      "operator_public_key_b64": "asXxwWhk1DttLS3pTuQw58UctnrrIgall0TpBpCqaJA=",
+      "pristine_signed_verify_oob": true
+    },
+    {
+      "seed": 33,
+      "attacks": [
+        "truncate_tail",
+        "rewrite_payload",
+        "reorder_entries",
+        "rehash_rewrite",
+        "adversary_rewrites_unsigned_anchor",
+        "adversary_forge_signed_signature",
+        "adversary_signed_key_substitution"
+      ],
+      "rows": [
+        {
+          "attack": "truncate_tail",
+          "verify_passed": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "rewrite_payload",
+          "verify_passed": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "reorder_entries",
+          "verify_passed": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "rehash_rewrite",
+          "verify_passed": {
+            "hash_chain_only": true,
+            "unsigned_anchor_tip": false,
+            "signed_anchor_oob_key": false
+          },
+          "attack_detected": {
+            "hash_chain_only": false,
+            "unsigned_anchor_tip": true,
+            "signed_anchor_oob_key": true
+          }
+        },
+        {
+          "attack": "adversary_rewrites_unsigned_anchor",
+          "attack_detected": {
+            "operator_unsigned_anchor": true,
+            "operator_signed_oob": true,
+            "adversary_supplied_unsigned_anchor": false
+          }
+        },
+        {
+          "attack": "adversary_forge_signed_signature",
+          "attack_detected": {
+            "operator_unsigned_anchor": true,
+            "operator_signed_oob": true,
+            "bitflip_signed_oob": true
+          },
+          "note": "bitflip is not comparable to key substitution"
+        },
+        {
+          "attack": "adversary_signed_key_substitution",
+          "attack_detected": {
+            "signed_operator_oob_key": true,
+            "signed_trusting_embedded_key_in_anchor": false,
+            "unsigned_operator_tip": true,
+            "unsigned_adversary_supplied_tip": false
+          }
+        }
+      ],
+      "operator_public_key_b64": "TYRTAUTBWM/9nIQC6EUcfI32RebSoKcLm3qK+ynk0nk=",
+      "pristine_signed_verify_oob": true
+    }
+  ],
+  "operator_anchor_summary": [
+    {
+      "attack": "truncate_tail",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "hash_chain_only": "0/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      }
+    },
+    {
+      "attack": "rewrite_payload",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "hash_chain_only": "3/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      }
+    },
+    {
+      "attack": "reorder_entries",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "hash_chain_only": "3/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      }
+    },
+    {
+      "attack": "rehash_rewrite",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "hash_chain_only": "0/3",
+        "unsigned_anchor_tip": "3/3",
+        "signed_anchor_oob_key": "3/3"
+      }
+    }
+  ],
+  "adversary_summary": [
+    {
+      "attack": "adversary_rewrites_unsigned_anchor",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "operator_unsigned_anchor": "3/3",
+        "operator_signed_oob": "3/3",
+        "adversary_supplied_unsigned_anchor": "0/3"
+      }
+    },
+    {
+      "attack": "adversary_forge_signed_signature",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "operator_unsigned_anchor": "3/3",
+        "operator_signed_oob": "3/3",
+        "bitflip_signed_oob": "3/3"
+      }
+    },
+    {
+      "attack": "adversary_signed_key_substitution",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "detections": {
+        "signed_operator_oob_key": "3/3",
+        "signed_trusting_embedded_key_in_anchor": "0/3",
+        "unsigned_operator_tip": "3/3",
+        "unsigned_adversary_supplied_tip": "0/3"
+      }
+    }
+  ],
+  "pristine_control_signed_oob": 3
+}

@@ -43,20 +43,59 @@ def librebase_clone_note() -> dict[str, str]:
     }
 
 
-def record_environment(*, extra: dict[str, Any] | None = None) -> dict[str, Any]:
+def cpu_core_count() -> int | None:
+    try:
+        cpuinfo = Path("/proc/cpuinfo").read_text(encoding="utf-8", errors="replace")
+        return sum(1 for line in cpuinfo.splitlines() if line.startswith("processor"))
+    except OSError:
+        return None
+
+
+def cpu_model_name() -> str:
+    try:
+        cpuinfo = Path("/proc/cpuinfo").read_text(encoding="utf-8", errors="replace")
+        for line in cpuinfo.splitlines():
+            if line.lower().startswith("model name"):
+                return line.split(":", 1)[1].strip()
+    except OSError:
+        pass
+    name = platform.processor()
+    return name if name else "unknown"
+
+
+def memory_gib() -> float | None:
+    try:
+        meminfo = Path("/proc/meminfo").read_text(encoding="utf-8", errors="replace")
+        for line in meminfo.splitlines():
+            if line.startswith("MemTotal:"):
+                kib = int(line.split()[1])
+                return round(kib / (1024 * 1024), 2)
+    except (OSError, ValueError):
+        return None
+    return None
+
+
+def record_environment(
+    *, extra: dict[str, Any] | None = None, write: bool = True
+) -> dict[str, Any]:
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    mem = memory_gib()
     env = {
         "recorded_at": datetime.now(timezone.utc).isoformat(),
         "python_version": sys.version,
         "platform": platform.platform(),
+        "cpu_model": cpu_model_name(),
+        "cpu_cores": cpu_core_count(),
+        "memory_gib": mem,
         "repo_sha": repo_git_sha(),
         "default_seeds": list(DEFAULT_SEEDS),
         "librebase": librebase_clone_note(),
     }
     if extra:
         env.update(extra)
-    ENV_FILE.parent.mkdir(parents=True, exist_ok=True)
-    ENV_FILE.write_text(json.dumps(env, indent=2) + "\n", encoding="utf-8")
+    if write:
+        ENV_FILE.parent.mkdir(parents=True, exist_ok=True)
+        ENV_FILE.write_text(json.dumps(env, indent=2) + "\n", encoding="utf-8")
     return env
 
 
@@ -68,10 +107,14 @@ def write_result(metric_id: str, payload: dict[str, Any]) -> Path:
     return path
 
 
-def assert_output_outside_repo(output_dir: Path) -> Path:
-    """Harness results must not live inside the git checkout."""
+def assert_output_outside_repo(output_dir: Path, *, allow_results_dir: bool = False) -> Path:
+    """Harness results must not live inside the git checkout unless allow_results_dir."""
     resolved = output_dir.expanduser().resolve()
     repo = REPO_ROOT.resolve()
+    results = RESULTS_DIR.resolve()
+    if allow_results_dir and resolved == results:
+        results.mkdir(parents=True, exist_ok=True)
+        return results
     if resolved == repo or repo in resolved.parents:
         raise ValueError(
             f"output-dir must be outside the repository (got {resolved}, repo {repo})"
@@ -81,9 +124,13 @@ def assert_output_outside_repo(output_dir: Path) -> Path:
 
 
 def write_external_result(
-    output_dir: Path, filename: str, payload: dict[str, Any]
+    output_dir: Path,
+    filename: str,
+    payload: dict[str, Any],
+    *,
+    allow_results_dir: bool = False,
 ) -> Path:
-    path = assert_output_outside_repo(output_dir) / filename
+    path = assert_output_outside_repo(output_dir, allow_results_dir=allow_results_dir) / filename
     path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return path
 

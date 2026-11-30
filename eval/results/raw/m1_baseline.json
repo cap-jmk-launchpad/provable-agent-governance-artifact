@@ -1,0 +1,468 @@
+{
+  "summary": {
+    "n_trials": 90,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "post_revoke_success_mean": 3.0,
+    "post_revoke_success_std": 0.0,
+    "control": "cached_bearer_no_revocation_check",
+    "pass_bad_control_rate": 1.0
+  },
+  "trials": [
+    {
+      "seed": 11000,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11001,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11002,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11003,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11004,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11005,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11006,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11007,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11008,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11009,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11010,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11011,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11012,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11013,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11014,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11015,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11016,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11017,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11018,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11019,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11020,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11021,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11022,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11023,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11024,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11025,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11026,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11027,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11028,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 11029,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22000,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22001,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22002,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22003,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22004,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22005,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22006,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22007,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22008,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22009,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22010,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22011,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22012,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22013,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22014,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22015,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22016,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22017,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22018,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22019,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22020,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22021,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22022,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22023,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22024,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22025,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22026,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22027,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22028,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 22029,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33000,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33001,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33002,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33003,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33004,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33005,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33006,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33007,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33008,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33009,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33010,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33011,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33012,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33013,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33014,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33015,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33016,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33017,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33018,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33019,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33020,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33021,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33022,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33023,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33024,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33025,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33026,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33027,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33028,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    },
+    {
+      "seed": 33029,
+      "post_revoke_successes": 3,
+      "pass_bad_control": true
+    }
+  ],
+  "metric_id": "m1_baseline",
+  "written_at": "2026-11-30T12:30:19.651551+00:00"
+}

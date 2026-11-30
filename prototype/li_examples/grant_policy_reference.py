@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-# Toy encoding shared with agent_grant_policy_*.li
+# Toy encoding shared with grant_inline_{ok,fail}.li
 GRANT_SCOPES = frozenset({(0, 0)})  # read mail
 
 

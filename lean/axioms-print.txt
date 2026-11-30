@@ -1,0 +1,7 @@
+'ProvableGov.lemma1_attenuation' does not depend on any axioms
+'ProvableGov.prop1_after_revoke_mint' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop1_revocation_delegate' depends on axioms: [propext]
+'ProvableGov.prop1_revocation_invoke' depends on axioms: [propext]
+'ProvableGov.halt_property' depends on axioms: [propext]
+'ProvableGov.prop2_audit_payload_tamper' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_audit_entryHash_mismatch' depends on axioms: [propext, Quot.sound]

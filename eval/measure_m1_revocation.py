@@ -53,10 +53,13 @@ def main() -> None:
     lats = [t["latency_ms"] for t in all_trials]
     mu_r, sd_r, n = mean_std(reqs)
     mu_l, sd_l, _ = mean_std(lats)
-    sorted_lat = sorted(lats)
     from common import percentile
 
+    sorted_lat = sorted(lats)
+    sorted_req = sorted(reqs)
     p95 = percentile(sorted_lat, 95)
+    med_req = percentile(sorted_req, 50)
+    med_lat = percentile(sorted_lat, 50)
     pass_rate = sum(1 for t in all_trials if t["passes_leq_one_request"]) / len(all_trials)
 
     summary = {
@@ -67,6 +70,8 @@ def main() -> None:
         "latency_ms_mean": mu_l,
         "latency_ms_std": sd_l,
         "latency_ms_p95": p95,
+        "requests_until_fail_median": med_req,
+        "latency_ms_median": med_lat,
         "pass_rate": pass_rate,
         "target": "leq_1_request",
         "pass": pass_rate == 1.0 and mu_r <= 1.0,

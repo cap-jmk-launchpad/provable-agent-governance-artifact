@@ -1,6 +1,4 @@
-# R7 specimen: policy requests must stay inside consent grant G.
-# Encoding: tool 0 = read, resource 0 = mail (toy MCP pair).
-# Syntax follows lic li-tests/contracts_verify/caller_requires_ok.li (mirror of GitLab li-langverse/lic).
+# R7 negative (superseded): see governance-negative-example-B4.md for why this pair is not discriminative.
 
 def grant_contains(tool: int, resource: int) -> bool
   requires true
@@ -27,7 +25,10 @@ def deploy_agent(req_tool: int, req_resource: int) -> int
 
 def main() -> int
   requires true
-  ensures result == 0
+  ensures result == 1
   decreases 0
 =
-  return deploy_agent(0, 0)
+  return deploy_agent(1, 0)
+
+# Original had ensures result == 1 on main while deploy_agent ensures result == 0
+# (unrelated violation); see governance-negative-example-B4.md.

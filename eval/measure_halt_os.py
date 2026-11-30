@@ -185,6 +185,16 @@ def main() -> None:
         default=Path("/tmp/provable-agent-governance-eval"),
     )
     parser.add_argument(
+        "--allow-repo-output",
+        action="store_true",
+        help="Allow writing under eval/results/raw/",
+    )
+    parser.add_argument(
+        "--skip-env-record",
+        action="store_true",
+        help="Do not overwrite eval/results/environment.json",
+    )
+    parser.add_argument(
         "--worker",
         choices=("accept_sigterm", "ignore_sigterm", "both", "measured_suite"),
         default="measured_suite",
@@ -207,7 +217,10 @@ def main() -> None:
     seeds = [int(s.strip()) for s in args.seeds.split(",") if s.strip()]
 
     runs = _resolve_runs(args.worker, args.poll_s)
-    record_environment(extra={"metric": "halt_os", "seeds": seeds, "trials": args.trials})
+    record_environment(
+        extra={"metric": "halt_os", "seeds": seeds, "trials": args.trials},
+        write=not args.skip_env_record,
+    )
     blocks: dict[str, object] = {}
     for mode, poll in runs:
         block = run_block(
@@ -221,14 +234,19 @@ def main() -> None:
 
     payload = {
         "metric_id": "halt_os",
-        "worker_script": str(WORKER),
+        "worker_script": "eval/agent_worker_ignore_inband.py",
         "blocks": blocks,
         "note": (
             "measured_suite runs accept@5ms, accept@1ms, ignore@1ms; "
             "--poll-s applies uniformly when worker is both"
         ),
     }
-    out_path = write_external_result(args.output_dir, "halt_os.json", payload)
+    out_path = write_external_result(
+        args.output_dir,
+        "halt_os.json",
+        payload,
+        allow_results_dir=args.allow_repo_output,
+    )
     print(json.dumps({**payload, "written_to": str(out_path)}, indent=2))
 
 

@@ -1,8 +1,10 @@
 {
-  "recorded_at": "2026-11-25T09:24:17.424838+00:00",
+  "recorded_at": "2026-11-30T11:39:47.881110+00:00",
   "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
   "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
-  "repo_sha": "3ad7982029e38309aeb3c8e0a5286b7670227a55",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "memory_gib": 15.63,
+  "repo_sha": "0eb230bade560f358350cba4dc01cb3a27e9a41c",
   "default_seeds": [
     11,
     22,
