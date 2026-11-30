@@ -4,4 +4,5 @@ import ProvableGov.Attenuation
 import ProvableGov.Revocation
 import ProvableGov.Halt
 import ProvableGov.Audit
+import ProvableGov.OperationTrace
 import ProvableGov.AxiomsReport

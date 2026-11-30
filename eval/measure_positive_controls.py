@@ -12,6 +12,7 @@ sys.path.insert(0, str(_REPO))
 sys.path.insert(0, str(_REPO / "prototype"))
 
 from common import DEFAULT_SEEDS, TRIALS_M1_M2, mean_std, record_environment, write_result  # noqa: E402
+from combined_pass import patch_stub_m1_m4  # noqa: E402
 from positive_controls import (  # noqa: E402
     m1_deny_all_trial,
     m1_positive_trial,
@@ -63,6 +64,7 @@ def main() -> None:
             "batches": m4_deny,
         },
     )
+    patch_stub_m1_m4()
     print(json.dumps({"m1_positive": summarise_allow(m1_pos), "m1_deny_all": summarise_allow(m1_deny)}, indent=2))
 
 

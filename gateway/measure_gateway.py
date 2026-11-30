@@ -16,6 +16,7 @@ _ROOT = Path(__file__).resolve().parent
 _REPO = _ROOT.parent
 sys.path.insert(0, str(_REPO))
 sys.path.insert(0, str(_REPO / "prototype"))
+sys.path.insert(0, str(_REPO / "eval"))
 sys.path.insert(0, str(_ROOT))
 
 from eval.common import DEFAULT_SEEDS, TRIALS_M4, mean_std as eval_mean_std, record_environment  # noqa: E402
@@ -104,15 +105,18 @@ def trial_m1_deny_all(seed: int, gs: GatewayState) -> dict:
 
 
 def batch_m4_positive(seed: int, gs: GatewayState) -> dict:
+    from positive_controls import PARENT_SCOPES_M4, proper_child_subset  # noqa: WPS433
+
+    rng = random.Random(seed)
     org = OrganisationState()
     gs.org = org
-    parent_scopes = frozenset({Scope("read", "mail"), Scope("write", "db")})
+    parent_scopes = PARENT_SCOPES_M4
     gid = f"g-m4pos-{seed}"
     org.grants.create_grant(gid, "agent-a", parent_scopes, ttl_seconds=3600)
     mint_token(org, gid, "agent-a")
-    child = frozenset({Scope("read", "mail")})
     allows = 0
     for _ in range(30):
+        child = proper_child_subset(rng, parent_scopes)
         if gateway_delegate(gs, gid, parent_scopes, child):
             allows += 1
     return {"seed": seed, "attempts": 30, "allows": allows, "allow_rate": allows / 30, "pass": allows == 30}
@@ -248,6 +252,10 @@ def main() -> None:
         json.dumps({"summary": deny_summary, "m1_trials": m1_deny, "m4_batches": m4_deny}, indent=2) + "\n",
         encoding="utf-8",
     )
+    m1["summary"]["pass_metric_only"] = m1["summary"]["pass"]
+    m4["summary"]["pass_metric_only"] = m4["summary"]["pass"]
+    m1["summary"]["pass"] = m1["summary"]["pass_metric_only"] and pos_summary["m1"]["pass"] and deny_summary["m1"]["pass"]
+    m4["summary"]["pass"] = m4["summary"]["pass_metric_only"] and pos_summary["m4"]["pass"] and deny_summary["m4"]["pass"]
     record["m1"] = m1["summary"]
     record["m4"] = m4["summary"]
     record["positive_controls"] = pos_summary

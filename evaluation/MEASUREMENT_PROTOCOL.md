@@ -38,6 +38,17 @@ Measured: intact verify and tamper detect via Obsevia replay mock; see `m3_audit
 
 Measured: 100 fuzz widen attempts × 3 seeds; see `m4_delegation.json`.
 
+### 9.1 — Combined pass (M1 and M4)
+
+M1 and M4 **pass** flags in `m1_revocation.json`, `m4_delegation.json`, and
+`gateway/results/raw/gateway_summary.json` require **all** of:
+
+1. Primary metric target (M1: first post-revoke invoke fails within one request; M4: 100% reject widening attempts).
+2. Positive control: 100% allow rate on legitimate stub/OPA operations (`m1_positive.json`, `m4_positive.json`; M4 uses random proper child-scope subsets per seed 11/22/33).
+3. Deny-all control: 0% allow rate (`m1_deny_all.json`, `m4_deny_all.json` / gateway deny-all policies).
+
+`eval/measure_positive_controls.py` refreshes combined pass on the stub after controls run; `gateway/measure_gateway.py` applies the same rule to gateway summaries.
+
 ### M5 — Injection containment (A/B, provenance filter)
 
 Measured: holdout corpus, arms A/B; see `m5_injection.json`.

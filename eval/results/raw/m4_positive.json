@@ -12,23 +12,75 @@
       "attempts": 30,
       "allows": 30,
       "allow_rate": 1.0,
-      "pass": true
+      "pass": true,
+      "parent_scopes": [
+        "read:files",
+        "read:mail",
+        "write:db"
+      ],
+      "child_samples_first3": [
+        [
+          "read:mail",
+          "write:db"
+        ],
+        [
+          "read:files",
+          "write:db"
+        ],
+        [
+          "write:db"
+        ]
+      ]
     },
     {
       "seed": 22,
       "attempts": 30,
       "allows": 30,
       "allow_rate": 1.0,
-      "pass": true
+      "pass": true,
+      "parent_scopes": [
+        "read:files",
+        "read:mail",
+        "write:db"
+      ],
+      "child_samples_first3": [
+        [
+          "read:files"
+        ],
+        [
+          "write:db"
+        ],
+        [
+          "read:files",
+          "write:db"
+        ]
+      ]
     },
     {
       "seed": 33,
       "attempts": 30,
       "allows": 30,
       "allow_rate": 1.0,
-      "pass": true
+      "pass": true,
+      "parent_scopes": [
+        "read:files",
+        "read:mail",
+        "write:db"
+      ],
+      "child_samples_first3": [
+        [
+          "write:db"
+        ],
+        [
+          "read:mail"
+        ],
+        [
+          "read:files",
+          "write:db"
+        ]
+      ]
     }
   ],
   "metric_id": "m4_positive",
-  "written_at": "2026-11-30T12:30:19.605551+00:00"
+  "written_at": "2026-11-30T12:51:34.585040+00:00"
 }

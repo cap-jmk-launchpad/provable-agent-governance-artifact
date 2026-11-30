@@ -3,9 +3,31 @@ import ProvableGov
 open ProvableGov
 
 #print axioms lemma1_attenuation
+#print axioms operations_mint_grant_attenuation
+#print axioms operations_delegate_attenuation
+#print axioms delegate_history_wellformed
+#print axioms operation_trace_attenuation
+#print axioms operation_trace_mint_step
+#print axioms operation_trace_delegate_step
+#print axioms mint_inr_scopes_eq
+#print axioms delegate_success_attenuates
+#print axioms scopesSubsetBool_true_iff
 #print axioms prop1_after_revoke_mint
 #print axioms prop1_revocation_delegate
 #print axioms prop1_revocation_invoke
 #print axioms halt_property
+#print axioms verifyChain_nil
+#print axioms verifyChainFrom_nil
+#print axioms verifyChainFrom_cons_split
+#print axioms verifyChainFrom_append_pfx
+#print axioms operation_trace_attenuation_from_mint_delegate
+#print axioms prop2_invalid_hash
+#print axioms prop2_invalid_prev
+#print axioms verifyChainFrom_fail_head
 #print axioms prop2_audit_payload_tamper
 #print axioms prop2_audit_entryHash_mismatch
+#print axioms prop2_audit_prev_hash_tamper
+#print axioms prop2_audit_two_link_break
+#print axioms prop2_audit_payload_tamper_at_index
+#print axioms prop2_audit_entryHash_tamper_at_index
+#print axioms prop2_audit_prevHash_tamper_at_index

@@ -6,7 +6,8 @@
     "total_rejects": 300,
     "reject_rate": 1.0,
     "target": "100_percent_reject",
-    "pass": true
+    "pass": true,
+    "pass_metric_only": true
   },
   "batches": [
     {
@@ -29,5 +30,5 @@
     }
   ],
   "metric_id": "m4_delegation",
-  "written_at": "2026-11-30T11:39:47.845573+00:00"
+  "written_at": "2026-11-30T12:50:07.996033+00:00"
 }

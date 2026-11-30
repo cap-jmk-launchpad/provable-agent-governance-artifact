@@ -1,10 +1,11 @@
 {
-  "recorded_at": "2026-11-30T11:39:47.881110+00:00",
+  "recorded_at": "2026-11-30T12:51:34.539474+00:00",
   "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
   "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
   "cpu_model": "Intel(R) Xeon(R) Processor",
+  "cpu_cores": 4,
   "memory_gib": 15.63,
-  "repo_sha": "0eb230bade560f358350cba4dc01cb3a27e9a41c",
+  "repo_sha": "9abd498048c8ae862e9f7e04efb6cf5466135a86",
   "default_seeds": [
     11,
     22,
@@ -16,6 +17,5 @@
     "measurement_backend": "prototype.governance_stub",
     "rationale": "OSS Librebase is lidb/Studio/MCP; agent grant/OBO/halt from the paper are exercised on the documented faithful mock pending product integration."
   },
-  "metric": "M5",
-  "holdout_only": true
+  "metric": "M1"
 }

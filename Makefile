@@ -21,7 +21,7 @@ $(OPA_BIN):
 gateway-run: $(OPA_BIN)
 	OPA_BIN=$(OPA_BIN) $(PYTHON) $(GATEWAY_DIR)/measure_gateway.py
 
-measure: measure-m1 measure-m2 measure-m3 measure-m4 measure-m5 measure-baselines measure-drills generate
+measure: measure-m1 measure-m2 measure-m3 measure-m4 measure-m5 measure-baselines measure-drills measure-positive-controls generate
 
 measure-m1:
 	$(PYTHON) eval/measure_m1_revocation.py

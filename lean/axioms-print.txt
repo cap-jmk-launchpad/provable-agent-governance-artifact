@@ -1,7 +1,29 @@
 'ProvableGov.lemma1_attenuation' does not depend on any axioms
+'ProvableGov.operations_mint_grant_attenuation' depends on axioms: [propext]
+'ProvableGov.operations_delegate_attenuation' depends on axioms: [propext, Quot.sound]
+'ProvableGov.delegate_history_wellformed' depends on axioms: [propext, Quot.sound]
+'ProvableGov.operation_trace_attenuation' does not depend on any axioms
+'ProvableGov.operation_trace_mint_step' depends on axioms: [propext]
+'ProvableGov.operation_trace_delegate_step' depends on axioms: [propext, Quot.sound]
+'ProvableGov.mint_inr_scopes_eq' depends on axioms: [propext]
+'ProvableGov.delegate_success_attenuates' depends on axioms: [propext, Quot.sound]
+'ProvableGov.scopesSubsetBool_true_iff' depends on axioms: [propext, Quot.sound]
 'ProvableGov.prop1_after_revoke_mint' depends on axioms: [propext, Quot.sound]
 'ProvableGov.prop1_revocation_delegate' depends on axioms: [propext]
 'ProvableGov.prop1_revocation_invoke' depends on axioms: [propext]
 'ProvableGov.halt_property' depends on axioms: [propext]
+'ProvableGov.verifyChain_nil' does not depend on any axioms
+'ProvableGov.verifyChainFrom_nil' does not depend on any axioms
+'ProvableGov.verifyChainFrom_cons_split' depends on axioms: [propext]
+'ProvableGov.verifyChainFrom_append_pfx' depends on axioms: [propext]
+'ProvableGov.operation_trace_attenuation_from_mint_delegate' does not depend on any axioms
+'ProvableGov.prop2_invalid_hash' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_invalid_prev' depends on axioms: [propext, Quot.sound]
+'ProvableGov.verifyChainFrom_fail_head' depends on axioms: [propext]
 'ProvableGov.prop2_audit_payload_tamper' depends on axioms: [propext, Quot.sound]
 'ProvableGov.prop2_audit_entryHash_mismatch' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_audit_prev_hash_tamper' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_audit_two_link_break' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_audit_payload_tamper_at_index' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_audit_entryHash_tamper_at_index' depends on axioms: [propext, Quot.sound]
+'ProvableGov.prop2_audit_prevHash_tamper_at_index' depends on axioms: [propext, Quot.sound]
