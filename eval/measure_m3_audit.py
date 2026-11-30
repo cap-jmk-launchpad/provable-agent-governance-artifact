@@ -34,7 +34,7 @@ def trial(seed: int) -> dict:
 
 
 def main() -> None:
-    record_environment(extra={"metric": "M3"})
+    record_environment(extra={"metric": "M3"}, write=False)
     trials = [trial(s) for s in DEFAULT_SEEDS]
     pass_rate = sum(1 for t in trials if t["pass"]) / len(trials)
     summary = {

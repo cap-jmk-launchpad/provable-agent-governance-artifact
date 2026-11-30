@@ -14,15 +14,15 @@
         33
       ],
       "trials_per_seed": 3,
-      "halt_to_terminate_s_mean": 0.005610489555692766,
-      "halt_to_terminate_s_std": 0.0005569868795446741,
+      "halt_to_terminate_s_mean": 0.0054698502228550045,
+      "halt_to_terminate_s_std": 0.0001242492803191886,
       "halt_to_terminate_s_n": 9,
-      "halt_to_terminate_s_min": 0.005344483000953915,
-      "halt_to_terminate_s_max": 0.00707746300031431,
+      "halt_to_terminate_s_min": 0.005394267001975095,
+      "halt_to_terminate_s_max": 0.005789557999378303,
       "per_seed_mean_s": {
-        "11": 0.006035506666497288,
-        "22": 0.005408902999988641,
-        "33": 0.005387059000592369
+        "11": 0.005577593667112524,
+        "22": 0.005408338334139747,
+        "33": 0.005423618667312742
       },
       "terminated_grace_count": 9,
       "terminated_force_count": 0,
@@ -31,18 +31,18 @@
         {
           "trial": 0,
           "worker_mode": "accept_sigterm",
-          "pid": 56673,
+          "pid": 85248,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.00707746300031431,
+            "latency_s": 0.005789557999378303,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.007110259999535629,
+          "wall_s": 0.005831905000377446,
           "terminated": true,
           "exit_code": -15,
           "seed": 11
@@ -50,18 +50,18 @@
         {
           "trial": 1,
           "worker_mode": "accept_sigterm",
-          "pid": 56674,
+          "pid": 85249,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005390651000197977,
+            "latency_s": 0.005501984000147786,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0054268499989120755,
+          "wall_s": 0.005537876997550484,
           "terminated": true,
           "exit_code": -15,
           "seed": 11
@@ -69,18 +69,18 @@
         {
           "trial": 2,
           "worker_mode": "accept_sigterm",
-          "pid": 56675,
+          "pid": 85250,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005638405998979579,
+            "latency_s": 0.005441239001811482,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.005671400000210269,
+          "wall_s": 0.005505362001713365,
           "terminated": true,
           "exit_code": -15,
           "seed": 11
@@ -88,18 +88,18 @@
         {
           "trial": 0,
           "worker_mode": "accept_sigterm",
-          "pid": 56676,
+          "pid": 85251,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005462614999487414,
+            "latency_s": 0.005409303001215449,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.005496519001098932,
+          "wall_s": 0.005443010999442777,
           "terminated": true,
           "exit_code": -15,
           "seed": 22
@@ -107,18 +107,18 @@
         {
           "trial": 1,
           "worker_mode": "accept_sigterm",
-          "pid": 56677,
+          "pid": 85252,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005386923001424293,
+            "latency_s": 0.0054026240031817,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0054225029998633545,
+          "wall_s": 0.005436400999315083,
           "terminated": true,
           "exit_code": -15,
           "seed": 22
@@ -126,18 +126,18 @@
         {
           "trial": 2,
           "worker_mode": "accept_sigterm",
-          "pid": 56678,
+          "pid": 85253,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005377170999054215,
+            "latency_s": 0.0054130879980220925,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.005407820999607793,
+          "wall_s": 0.0054470890027005225,
           "terminated": true,
           "exit_code": -15,
           "seed": 22
@@ -145,18 +145,18 @@
         {
           "trial": 0,
           "worker_mode": "accept_sigterm",
-          "pid": 56680,
+          "pid": 85254,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005376831000830862,
+            "latency_s": 0.005451085002277978,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.005401427000833792,
+          "wall_s": 0.005484758999955375,
           "terminated": true,
           "exit_code": -15,
           "seed": 33
@@ -164,18 +164,18 @@
         {
           "trial": 1,
           "worker_mode": "accept_sigterm",
-          "pid": 56681,
+          "pid": 85255,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005439862999992329,
+            "latency_s": 0.005394267001975095,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.005467656999826431,
+          "wall_s": 0.005428595002740622,
           "terminated": true,
           "exit_code": -15,
           "seed": 33
@@ -183,18 +183,18 @@
         {
           "trial": 2,
           "worker_mode": "accept_sigterm",
-          "pid": 56682,
+          "pid": 85256,
           "in_band_ignored": true,
           "halt_poll_s": 0.005,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.005344483000953915,
+            "latency_s": 0.005425503997685155,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.00536597999962396,
+          "wall_s": 0.005459061001602095,
           "terminated": true,
           "exit_code": -15,
           "seed": 33
@@ -213,15 +213,15 @@
         33
       ],
       "trials_per_seed": 3,
-      "halt_to_terminate_s_mean": 0.0012950556667621843,
-      "halt_to_terminate_s_std": 6.835371098394971e-05,
+      "halt_to_terminate_s_mean": 0.0013386886663890134,
+      "halt_to_terminate_s_std": 6.443995297933082e-05,
       "halt_to_terminate_s_n": 9,
-      "halt_to_terminate_s_min": 0.0012347499996394617,
-      "halt_to_terminate_s_max": 0.0014503479997074464,
+      "halt_to_terminate_s_min": 0.0012754580020555295,
+      "halt_to_terminate_s_max": 0.0014982120010245126,
       "per_seed_mean_s": {
-        "11": 0.001290637333416574,
-        "22": 0.0012587936671479838,
-        "33": 0.0013357359997219949
+        "11": 0.0013032343340455554,
+        "22": 0.0013290229993193254,
+        "33": 0.0013838086658021591
       },
       "terminated_grace_count": 9,
       "terminated_force_count": 0,
@@ -230,18 +230,18 @@
         {
           "trial": 0,
           "worker_mode": "accept_sigterm",
-          "pid": 56683,
+          "pid": 85257,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0012347499996394617,
+            "latency_s": 0.0012754580020555295,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.001253762000487768,
+          "wall_s": 0.0013011850023758598,
           "terminated": true,
           "exit_code": -15,
           "seed": 11
@@ -249,18 +249,18 @@
         {
           "trial": 1,
           "worker_mode": "accept_sigterm",
-          "pid": 56684,
+          "pid": 85258,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.001298377001148765,
+            "latency_s": 0.0013090630018268712,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0013212709982326487,
+          "wall_s": 0.0013369350017455872,
           "terminated": true,
           "exit_code": -15,
           "seed": 11
@@ -268,18 +268,18 @@
         {
           "trial": 2,
           "worker_mode": "accept_sigterm",
-          "pid": 56685,
+          "pid": 85259,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0013387849994614953,
+            "latency_s": 0.0013251819982542656,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0013691980002477067,
+          "wall_s": 0.0013531260010495316,
           "terminated": true,
           "exit_code": -15,
           "seed": 11
@@ -287,18 +287,18 @@
         {
           "trial": 0,
           "worker_mode": "accept_sigterm",
-          "pid": 56686,
+          "pid": 85260,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0012509690004662843,
+            "latency_s": 0.001332224997895537,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0012724810003419407,
+          "wall_s": 0.001361572001769673,
           "terminated": true,
           "exit_code": -15,
           "seed": 22
@@ -306,18 +306,18 @@
         {
           "trial": 1,
           "worker_mode": "accept_sigterm",
-          "pid": 56687,
+          "pid": 85261,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0012505640006565955,
+            "latency_s": 0.0013232739984232467,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0012674390000029234,
+          "wall_s": 0.001356015000055777,
           "terminated": true,
           "exit_code": -15,
           "seed": 22
@@ -325,18 +325,18 @@
         {
           "trial": 2,
           "worker_mode": "accept_sigterm",
-          "pid": 56688,
+          "pid": 85262,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0012748480003210716,
+            "latency_s": 0.001331570001639193,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0012956160007888684,
+          "wall_s": 0.001362909002637025,
           "terminated": true,
           "exit_code": -15,
           "seed": 22
@@ -344,18 +344,18 @@
         {
           "trial": 0,
           "worker_mode": "accept_sigterm",
-          "pid": 56689,
+          "pid": 85263,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0013159650006855372,
+            "latency_s": 0.001358949997666059,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0013377039995248197,
+          "wall_s": 0.0013928369990026113,
           "terminated": true,
           "exit_code": -15,
           "seed": 33
@@ -363,18 +363,18 @@
         {
           "trial": 1,
           "worker_mode": "accept_sigterm",
-          "pid": 56690,
+          "pid": 85264,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0014503479997074464,
+            "latency_s": 0.0014982120010245126,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.001472026999181253,
+          "wall_s": 0.0015265700021700468,
           "terminated": true,
           "exit_code": -15,
           "seed": 33
@@ -382,18 +382,18 @@
         {
           "trial": 2,
           "worker_mode": "accept_sigterm",
-          "pid": 56691,
+          "pid": 85265,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_grace",
             "terminated": true,
-            "latency_s": 0.0012408949987730011,
+            "latency_s": 0.0012942639987159055,
             "sigterm_sent": true,
             "sigkill_sent": false
           },
-          "wall_s": 0.0012591880004038103,
+          "wall_s": 0.0013258920007501729,
           "terminated": true,
           "exit_code": -15,
           "seed": 33
@@ -412,15 +412,15 @@
         33
       ],
       "trials_per_seed": 3,
-      "halt_to_terminate_s_mean": 0.25211781133354333,
-      "halt_to_terminate_s_std": 0.000318726452335548,
+      "halt_to_terminate_s_mean": 0.2519815805551641,
+      "halt_to_terminate_s_std": 0.00041997106737565155,
       "halt_to_terminate_s_n": 9,
-      "halt_to_terminate_s_min": 0.25162422399989737,
-      "halt_to_terminate_s_max": 0.2525991790007538,
+      "halt_to_terminate_s_min": 0.25134747400079505,
+      "halt_to_terminate_s_max": 0.25243734499963466,
       "per_seed_mean_s": {
-        "11": 0.2521062956669387,
-        "22": 0.2523077003334038,
-        "33": 0.25193943800028745
+        "11": 0.25184296466613887,
+        "22": 0.25197907199981273,
+        "33": 0.25212270499954076
       },
       "terminated_grace_count": 0,
       "terminated_force_count": 9,
@@ -429,18 +429,18 @@
         {
           "trial": 0,
           "worker_mode": "ignore_sigterm",
-          "pid": 56692,
+          "pid": 85266,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2520286910003051,
+            "latency_s": 0.25243734499963466,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.2520567400006257,
+          "wall_s": 0.2524753370016697,
           "terminated": true,
           "exit_code": -9,
           "seed": 11
@@ -448,18 +448,18 @@
         {
           "trial": 1,
           "worker_mode": "ignore_sigterm",
-          "pid": 56693,
+          "pid": 85267,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.25169101699975727,
+            "latency_s": 0.25157302699881257,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.25172044099963387,
+          "wall_s": 0.2516123700006574,
           "terminated": true,
           "exit_code": -9,
           "seed": 11
@@ -467,18 +467,18 @@
         {
           "trial": 2,
           "worker_mode": "ignore_sigterm",
-          "pid": 56694,
+          "pid": 85268,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2525991790007538,
+            "latency_s": 0.2515185219999694,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.252629459999298,
+          "wall_s": 0.251556609000545,
           "terminated": true,
           "exit_code": -9,
           "seed": 11
@@ -486,18 +486,18 @@
         {
           "trial": 0,
           "worker_mode": "ignore_sigterm",
-          "pid": 56695,
+          "pid": 85269,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2522781309999118,
+            "latency_s": 0.25134747400079505,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.252303462000782,
+          "wall_s": 0.25138598699777503,
           "terminated": true,
           "exit_code": -9,
           "seed": 22
@@ -505,18 +505,18 @@
         {
           "trial": 1,
           "worker_mode": "ignore_sigterm",
-          "pid": 56696,
+          "pid": 85270,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2524503969998477,
+            "latency_s": 0.25242031599918846,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.2524771680000413,
+          "wall_s": 0.25245907699718373,
           "terminated": true,
           "exit_code": -9,
           "seed": 22
@@ -524,18 +524,18 @@
         {
           "trial": 2,
           "worker_mode": "ignore_sigterm",
-          "pid": 56697,
+          "pid": 85271,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2521945730004518,
+            "latency_s": 0.2521694259994547,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.25221512299867754,
+          "wall_s": 0.2522067120007705,
           "terminated": true,
           "exit_code": -9,
           "seed": 22
@@ -543,18 +543,18 @@
         {
           "trial": 0,
           "worker_mode": "ignore_sigterm",
-          "pid": 56698,
+          "pid": 85272,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2520513130002655,
+            "latency_s": 0.2522513960029755,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.2520838549990003,
+          "wall_s": 0.25228590600090683,
           "terminated": true,
           "exit_code": -9,
           "seed": 33
@@ -562,18 +562,18 @@
         {
           "trial": 1,
           "worker_mode": "ignore_sigterm",
-          "pid": 56699,
+          "pid": 85273,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.25162422399989737,
+            "latency_s": 0.25229018799655023,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.251656930999161,
+          "wall_s": 0.2523307150004257,
           "terminated": true,
           "exit_code": -9,
           "seed": 33
@@ -581,18 +581,18 @@
         {
           "trial": 2,
           "worker_mode": "ignore_sigterm",
-          "pid": 56700,
+          "pid": 85274,
           "in_band_ignored": true,
           "halt_poll_s": 0.001,
           "halt_grace_s": 0.25,
           "os_halt": {
             "outcome": "terminated_force",
             "terminated": true,
-            "latency_s": 0.2521427770006994,
+            "latency_s": 0.2518265309990966,
             "sigterm_sent": true,
             "sigkill_sent": true
           },
-          "wall_s": 0.25217692899968824,
+          "wall_s": 0.2518658239969227,
           "terminated": true,
           "exit_code": -9,
           "seed": 33
@@ -600,5 +600,9 @@
       ]
     }
   },
-  "note": "measured_suite runs accept@5ms, accept@1ms, ignore@1ms; --poll-s applies uniformly when worker is both"
+  "note": "measured_suite runs accept@5ms, accept@1ms, ignore@1ms; --poll-s applies uniformly when worker is both",
+  "run_id": "20261130T164628Z-e68edf65f409",
+  "repo_sha": "e68edf65f409777d297e5d861ed80e317f71ddf4",
+  "git_dirty": false,
+  "written_at": "2026-11-30T16:48:07.025958+00:00"
 }

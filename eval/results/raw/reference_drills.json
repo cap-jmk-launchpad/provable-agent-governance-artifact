@@ -1,6 +1,6 @@
 {
   "metric_id": "reference_drills",
-  "head_sha_measured": "ba0b11b8ca84c71ea0ad90e7b845d7f8b016b2a5",
+  "head_sha_measured": "e68edf65f409777d297e5d861ed80e317f71ddf4",
   "source": "eval/write_reference_drills.py",
   "source_inputs": [
     "audit_anchor_attacks.json",
@@ -66,14 +66,14 @@
       "n_trials": 9,
       "terminated_all": 9,
       "sigkill_escalation": "0/9",
-      "latency_ms_mean": 5.61,
-      "latency_ms_std": 0.56,
-      "latency_ms_min": 5.34,
-      "latency_ms_max": 7.08,
+      "latency_ms_mean": 5.47,
+      "latency_ms_std": 0.12,
+      "latency_ms_min": 5.39,
+      "latency_ms_max": 5.79,
       "per_seed_mean_ms": {
-        "11": 6.04,
+        "11": 5.58,
         "22": 5.41,
-        "33": 5.39
+        "33": 5.42
       },
       "note": null
     },
@@ -81,14 +81,14 @@
       "n_trials": 9,
       "terminated_all": 9,
       "sigkill_escalation": "0/9",
-      "latency_ms_mean": 1.3,
-      "latency_ms_std": 0.07,
-      "latency_ms_min": 1.23,
-      "latency_ms_max": 1.45,
+      "latency_ms_mean": 1.34,
+      "latency_ms_std": 0.06,
+      "latency_ms_min": 1.28,
+      "latency_ms_max": 1.5,
       "per_seed_mean_ms": {
-        "11": 1.29,
-        "22": 1.26,
-        "33": 1.34
+        "11": 1.3,
+        "22": 1.33,
+        "33": 1.38
       },
       "note": null
     },
@@ -96,14 +96,14 @@
       "n_trials": 9,
       "terminated_all": 9,
       "sigkill_escalation": "9/9",
-      "latency_ms_mean": 252.12,
-      "latency_ms_std": 0.32,
-      "latency_ms_min": 251.62,
-      "latency_ms_max": 252.6,
+      "latency_ms_mean": 251.98,
+      "latency_ms_std": 0.42,
+      "latency_ms_min": 251.35,
+      "latency_ms_max": 252.44,
       "per_seed_mean_ms": {
-        "11": 252.11,
-        "22": 252.31,
-        "33": 251.94
+        "11": 251.84,
+        "22": 251.98,
+        "33": 252.12
       },
       "note": null
     },
@@ -111,5 +111,8 @@
       "halt_os.json"
     ]
   },
-  "written_at": "2026-11-30T15:53:46.899150+00:00"
+  "run_id": "20261130T164628Z-e68edf65f409",
+  "repo_sha": "e68edf65f409777d297e5d861ed80e317f71ddf4",
+  "git_dirty": false,
+  "written_at": "2026-11-30T16:48:07.063862+00:00"
 }

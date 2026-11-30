@@ -27,7 +27,7 @@ def trial(seed: int) -> dict:
 
 
 def main() -> None:
-    record_environment(extra={"metric": "M2"})
+    record_environment(extra={"metric": "M2"}, write=False)
     trials = []
     for seed in DEFAULT_SEEDS:
         for i in range(TRIALS_M1_M2):
@@ -39,13 +39,40 @@ def main() -> None:
     med = percentile(sorted(lats), 50)
     pass_rate = sum(1 for t in trials if t["pass_leq_10s"]) / len(trials)
 
+    per_seed_mean: dict[str, float] = {}
+    per_seed_sd: dict[str, float] = {}
+    per_seed_p99: dict[str, float] = {}
+    per_seed_max: dict[str, float] = {}
+    for seed in DEFAULT_SEEDS:
+        seed_lats = [
+            t["halt_to_reject_s"]
+            for t in trials
+            if t["reject_observed"] and t["seed"] // 1000 == seed
+        ]
+        sm, ss, _ = mean_std(seed_lats)
+        per_seed_mean[str(seed)] = sm
+        per_seed_sd[str(seed)] = ss
+        sorted_sl = sorted(seed_lats)
+        per_seed_p99[str(seed)] = percentile(sorted_sl, 99)
+        per_seed_max[str(seed)] = max(seed_lats) if seed_lats else 0.0
+
     summary = {
         "n_trials": len(trials),
         "seeds": list(DEFAULT_SEEDS),
+        "halt_to_reject_s_pooled_mean": mu,
+        "halt_to_reject_s_pooled_std": sd,
         "halt_to_reject_s_mean": mu,
         "halt_to_reject_s_std": sd,
+        "halt_to_reject_s_per_seed_mean": per_seed_mean,
+        "halt_to_reject_s_per_seed_std": per_seed_sd,
+        "halt_to_reject_s_per_seed_p99": per_seed_p99,
+        "halt_to_reject_s_per_seed_max": per_seed_max,
         "halt_to_reject_s_p95": p95,
+        "halt_to_reject_s_p99": percentile(sorted(lats), 99),
+        "halt_to_reject_s_max": max(lats) if lats else 0.0,
         "halt_to_reject_s_median": med,
+        "halt_to_reject_s_report_primary": "per_seed_mean_sd",
+        "pooled_mean_outlier_sensitive": sd > mu if mu > 0 else False,
         "pass_rate": pass_rate,
         "target": "leq_10s",
         "pass": pass_rate == 1.0 and p95 <= 10.0,

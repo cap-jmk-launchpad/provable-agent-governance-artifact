@@ -7,17 +7,29 @@
 \newcommand{\EvalMOnePass}{yes}
 \newcommand{\EvalMOneReq}{1.000 ($n=90$)}
 \newcommand{\EvalMOneReqMed}{1.000}
-\newcommand{\EvalMOneLat}{0.008 $\pm$ 0.071 ($n=90$)\,ms}
-\newcommand{\EvalMOneLatMed}{0.001\,ms}
-\newcommand{\EvalMOneLatPtf}{0.002\,ms}
-\newcommand{\EvalMTwoMedian}{0.001}
-\newcommand{\EvalMTwoStd}{0.007}
+\newcommand{\EvalAbstractLatencyNote}{M2 pooled mean is outlier-sensitive; Table~\ref{tab:eval-latency} reports medians, p95, p99, and per-seed max}
+\newcommand{\EvalMOneLatPerSeed}{0.001$\pm$0.001, 0.001$\pm$0.000, 0.001$\pm$0.000\,ms}
+\newcommand{\EvalMOneLatPooled}{0.001 $\pm$ 0.001 ($n=90$)\,ms}
+\newcommand{\EvalMOneLatPooledInline}{0.001$\pm$0.001\,ms}
+\newcommand{\EvalMOneLat}{0.001 $\pm$ 0.001 ($n=90$)\,ms}
+\newcommand{\EvalMOneLatMed}{0.001}
+\newcommand{\EvalMOneLatPtf}{0.001}
+\newcommand{\EvalMOneLatPnn}{0.003}
+\newcommand{\EvalMOneLatMax}{0.006}
+\newcommand{\EvalMOneLatPsMax}{0.006}
+\newcommand{\EvalMTwoHaltMeanS}{0.000871}
+\newcommand{\EvalMTwoHaltStdS}{0.005245}
 \newcommand{\EvalMTwoN}{90}
 \newcommand{\EvalMTwoTrialsPerSeed}{30}
 \newcommand{\EvalMTwoPass}{yes}
-\newcommand{\EvalMTwoReport}{1.410 $\pm$ 7.378 ($n=90$)\,ms}
-\newcommand{\EvalMTwoMed}{0.311\,ms}
-\newcommand{\EvalMTwoPtf}{0.504\,ms}
+\newcommand{\EvalMTwoPerSeed}{0.277$\pm$0.092, 2.018$\pm$9.075, 0.318$\pm$0.118\,ms}
+\newcommand{\EvalMTwoPooled}{0.871 $\pm$ 5.245 ($n=90$)\,ms}
+\newcommand{\EvalMTwoPooledInline}{0.871$\pm$5.245\,ms}
+\newcommand{\EvalMTwoReport}{0.871 $\pm$ 5.245 ($n=90$)\,ms}
+\newcommand{\EvalMTwoMed}{0.289}
+\newcommand{\EvalMTwoPtf}{0.606}
+\newcommand{\EvalMTwoPnn}{6.275}
+\newcommand{\EvalMTwoLatMax}{50.055}
 \newcommand{\EvalMThreePass}{detect}
 \newcommand{\EvalMThreeN}{3}
 \newcommand{\EvalMFourRate}{100.0\%}
@@ -31,13 +43,19 @@
 \newcommand{\EvalMFivePass}{yes}
 \newcommand{\EvalMFiveSeeds}{3}
 \newcommand{\EvalRSevenOpaTests}{2}
-\newcommand{\EvalRSevenPass}{yes}
+\newcommand{\EvalRSevenExhaustive}{16}
+\newcommand{\EvalRSevenPass}{all pass}
+\newcommand{\EvalHostPython}{3.12.3}
+\newcommand{\EvalHostKernel}{6.12.113+}
+\newcommand{\EvalHostCpu}{Intel(R) Xeon(R) Processor}
+\newcommand{\EvalHostCores}{4}
+\newcommand{\EvalHostMem}{15.63}
 \newcommand{\EvalMOneBaseSuccess}{3.000 ($n=90$)}
 \newcommand{\EvalMOneBaseRate}{100.0\% post-revoke invoke OK}
 \newcommand{\EvalMTwoBaseNoReject}{100.0\% no reject w/o halt}
 \newcommand{\EvalMFourBaseWiden}{100.0\% widen accepted (on 250 widen attempts)}
 \newcommand{\EvalGatewayMOneReq}{1.000 ($n=90$)}
-\newcommand{\EvalGatewayMOneLat}{9.928 $\pm$ 0.909 ($n=90$)\,ms}
+\newcommand{\EvalGatewayMOneLat}{9.196 $\pm$ 0.601 ($n=90$)\,ms}
 \newcommand{\EvalGatewayMOnePass}{yes}
 \newcommand{\EvalGatewayMFourRate}{100.0\%}
 \newcommand{\EvalGatewayMFourN}{300}
@@ -50,6 +68,12 @@
 \newcommand{\EvalGatewayMFourPosAllow}{100.0\%}
 \newcommand{\EvalGatewayDenyMOneAllow}{0.0\%}
 \newcommand{\EvalGatewayDenyMFourAllow}{0.0\%}
+\newcommand{\EvalMOneLatColEleven}{0.001$\pm$0.001}
+\newcommand{\EvalMTwoLatColEleven}{0.277$\pm$0.092}
+\newcommand{\EvalMOneLatColTwentyTwo}{0.001$\pm$0.000}
+\newcommand{\EvalMTwoLatColTwentyTwo}{2.018$\pm$9.075}
+\newcommand{\EvalMOneLatColThirtyThree}{0.001$\pm$0.000}
+\newcommand{\EvalMTwoLatColThirtyThree}{0.318$\pm$0.118}
 \newcommand{\DrillAtkTruncateHash}{0/3}
 \newcommand{\DrillAtkTruncateUnsigned}{3/3}
 \newcommand{\DrillAtkTruncateSignedOob}{3/3}
@@ -73,12 +97,12 @@
 \newcommand{\DrillAdvSubstUnsOp}{3/3}
 \newcommand{\DrillAdvSubstUnsAdv}{0/3}
 \newcommand{\DrillAdvPristineSigned}{3/3}
-\newcommand{\DrillHaltAcceptFiveMean}{$5.61 \pm 0.56$}
+\newcommand{\DrillHaltAcceptFiveMean}{$5.47 \pm 0.12$}
 \newcommand{\DrillHaltAcceptFiveN}{9/9 \texttt{SIGTERM}}
-\newcommand{\DrillHaltAcceptOneMean}{$1.30 \pm 0.07$}
+\newcommand{\DrillHaltAcceptOneMean}{$1.34 \pm 0.06$}
 \newcommand{\DrillHaltAcceptOneN}{9/9 \texttt{SIGTERM}}
-\newcommand{\DrillHaltAcceptOnePerSeed}{1.29, 1.26, 1.34}
-\newcommand{\DrillHaltIgnoreOneMean}{$252.12 \pm 0.32$}
+\newcommand{\DrillHaltAcceptOnePerSeed}{1.30, 1.33, 1.38}
+\newcommand{\DrillHaltIgnoreOneMean}{$251.98 \pm 0.42$}
 \newcommand{\DrillHaltIgnoreOneN}{9/9 \texttt{SIGKILL}}
 \newcommand{\DrillHaltGrace}{0.25}
 \newcommand{\DrillHaltTrialsPerSeed}{3}

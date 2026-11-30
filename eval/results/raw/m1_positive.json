@@ -643,5 +643,8 @@
     }
   ],
   "metric_id": "m1_positive",
-  "written_at": "2026-11-30T15:53:46.941194+00:00"
+  "run_id": "20261130T164628Z-e68edf65f409",
+  "repo_sha": "e68edf65f409777d297e5d861ed80e317f71ddf4",
+  "git_dirty": false,
+  "written_at": "2026-11-30T16:47:38.328284+00:00"
 }

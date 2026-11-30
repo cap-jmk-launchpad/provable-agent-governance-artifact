@@ -1,7 +1,18 @@
 {
+  "recorded_at": "2026-11-30T16:46:48.272183+00:00",
+  "run_id": "20261130T164628Z-e68edf65f409",
+  "repo_sha": "e68edf65f409777d297e5d861ed80e317f71ddf4",
+  "git_dirty": false,
+  "opa_version": "Version: 1.0.0",
   "metric": "R7",
   "opa_bin": "gateway/.bin/opa",
   "policy_dir": "prototype/policy_examples",
+  "grant_pairs": [
+    {
+      "tool": 0,
+      "resource": 0
+    }
+  ],
   "opa_test": {
     "exit_code": 0,
     "stderr": "",
@@ -21,6 +32,264 @@
     "tests_failed": 0,
     "pass": true
   },
+  "exhaustive_containment": {
+    "package": "grant_deploy",
+    "domain_size": 16,
+    "mismatches": 0,
+    "pass": true,
+    "cases": [
+      {
+        "tool": 0,
+        "resource": 0,
+        "expected_allow": true,
+        "observed_allow": true,
+        "pass": true
+      },
+      {
+        "tool": 0,
+        "resource": 1,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 0,
+        "resource": 2,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 0,
+        "resource": 3,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 1,
+        "resource": 0,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 1,
+        "resource": 1,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 1,
+        "resource": 2,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 1,
+        "resource": 3,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 2,
+        "resource": 0,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 2,
+        "resource": 1,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 2,
+        "resource": 2,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 2,
+        "resource": 3,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 3,
+        "resource": 0,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 3,
+        "resource": 1,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 3,
+        "resource": 2,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      },
+      {
+        "tool": 3,
+        "resource": 3,
+        "expected_allow": false,
+        "observed_allow": false,
+        "pass": true
+      }
+    ]
+  },
+  "mutant_over_grant": {
+    "policy": "prototype/policy_examples/grant_deploy_over.rego",
+    "containment": {
+      "package": "grant_deploy_over",
+      "domain_size": 16,
+      "mismatches": 15,
+      "pass": false,
+      "cases": [
+        {
+          "tool": 0,
+          "resource": 0,
+          "expected_allow": true,
+          "observed_allow": true,
+          "pass": true
+        },
+        {
+          "tool": 0,
+          "resource": 1,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 0,
+          "resource": 2,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 0,
+          "resource": 3,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 1,
+          "resource": 0,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 1,
+          "resource": 1,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 1,
+          "resource": 2,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 1,
+          "resource": 3,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 2,
+          "resource": 0,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 2,
+          "resource": 1,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 2,
+          "resource": 2,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 2,
+          "resource": 3,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 3,
+          "resource": 0,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 3,
+          "resource": 1,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 3,
+          "resource": 2,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        },
+        {
+          "tool": 3,
+          "resource": 3,
+          "expected_allow": false,
+          "observed_allow": true,
+          "pass": false
+        }
+      ]
+    },
+    "rejected_by_check": true
+  },
+  "exhaustive_timing_ms": {
+    "per_seed": {
+      "11": 153.37958199961577,
+      "22": 140.34707199971308,
+      "33": 137.13555199865368
+    },
+    "mean": 143.62073533266084,
+    "std": 8.602603174688117,
+    "seeds": [
+      11,
+      22,
+      33
+    ]
+  },
   "python_reference": {
     "in_grant_ok": true,
     "out_of_grant_rejected": true,
@@ -29,6 +298,8 @@
   "summary": {
     "opa_tests_passed": 2,
     "opa_tests_failed": 0,
+    "exhaustive_pass": true,
+    "mutant_rejected": true,
     "pass": true
   }
 }

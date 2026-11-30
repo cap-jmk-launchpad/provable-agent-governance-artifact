@@ -53,7 +53,7 @@ def trial_batch(seed: int) -> dict:
 
 def main() -> None:
     sys.path.insert(0, str(_REPO))
-    record_environment(extra={"metric": "M4"})
+    record_environment(extra={"metric": "M4"}, write=False)
     batches = [trial_batch(s) for s in DEFAULT_SEEDS]
     total_attempts = sum(b["attempts"] for b in batches)
     total_rejects = sum(b["rejects"] for b in batches)

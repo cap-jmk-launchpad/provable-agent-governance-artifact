@@ -1,4 +1,7 @@
 {
+  "run_id": "20261130T164628Z-e68edf65f409",
+  "repo_sha": "e68edf65f409777d297e5d861ed80e317f71ddf4",
+  "git_dirty": false,
   "summary": {
     "m1": {
       "n_trials": 90,
