@@ -30,15 +30,15 @@ def repo_git_sha() -> str:
         return "unknown"
 
 
-def librebase_clone_note() -> dict[str, str]:
-    """Record whether OSS Librebase exposes governance APIs (spot-check, no secrets)."""
+def substrate_spot_check() -> dict[str, str]:
+    """Record that M1--M5 use only the in-repo generic reference (no product deployment)."""
     return {
-        "repository": "https://github.com/librebase-official/librebase",
-        "governance_grant_api": "not_present_in_oss_tree",
         "measurement_backend": "prototype.governance_stub",
+        "gateway_backend": "gateway.measure_gateway (OPA 1.0.0)",
+        "external_product_traces": "none",
         "rationale": (
-            "OSS Librebase is lidb/Studio/MCP; agent grant/OBO/halt from the paper "
-            "are exercised on the documented faithful mock pending product integration."
+            "All reported metrics come from the generic control-plane stub, "
+            "audit-viewer replay mock, and OPA gateway in this repository."
         ),
     }
 
@@ -89,7 +89,7 @@ def record_environment(
         "memory_gib": mem,
         "repo_sha": repo_git_sha(),
         "default_seeds": list(DEFAULT_SEEDS),
-        "librebase": librebase_clone_note(),
+        "substrate_spot_check": substrate_spot_check(),
     }
     if extra:
         env.update(extra)

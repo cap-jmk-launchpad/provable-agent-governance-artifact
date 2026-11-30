@@ -189,7 +189,7 @@ def main() -> None:
         "engine": "opa",
         "opa_version_text": opa_version(gs.opa_bin),
         "seeds": list(DEFAULT_SEEDS),
-        "environment": {k: v for k, v in env.items() if k != "librebase"},
+        "environment": {k: v for k, v in env.items() if k != "substrate_spot_check"},
     }
     m1_trials = []
     for seed in DEFAULT_SEEDS:

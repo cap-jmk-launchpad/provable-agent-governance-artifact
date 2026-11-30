@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""M3: hash-chain tamper detection (Librebase export + Obsevia replay mock)."""
+"""M3: hash-chain tamper detection (stub export + audit-viewer replay mock)."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ sys.path.insert(0, str(_REPO / "prototype"))
 
 from common import DEFAULT_SEEDS, record_environment, write_result
 from governance_stub import HashChainedAuditLog
-from obsevia_replay import export_chain, replay_verify
+from audit_viewer_replay import export_chain, replay_verify
 
 
 def trial(seed: int) -> dict:

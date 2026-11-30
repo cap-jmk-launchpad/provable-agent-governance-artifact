@@ -1,24 +1,21 @@
 {
-  "recorded_at": "2026-11-30T12:51:41.532705+00:00",
+  "recorded_at": "2026-11-30T12:51:34.539474+00:00",
   "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
   "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
   "cpu_model": "Intel(R) Xeon(R) Processor",
   "cpu_cores": 4,
   "memory_gib": 15.63,
-  "repo_sha": "d00c597d92b1b75adf3129ad303e658776260c1c",
+  "repo_sha": "9abd498048c8ae862e9f7e04efb6cf5466135a86",
   "default_seeds": [
     11,
     22,
     33
   ],
-  "librebase": {
-    "repository": "https://github.com/librebase-official/librebase",
-    "governance_grant_api": "not_present_in_oss_tree",
+  "substrate_spot_check": {
     "measurement_backend": "prototype.governance_stub",
-    "rationale": "OSS Librebase is lidb/Studio/MCP; agent grant/OBO/halt from the paper are exercised on the documented faithful mock pending product integration."
+    "gateway_backend": "gateway.measure_gateway (OPA 1.0.0)",
+    "external_product_traces": "none",
+    "rationale": "All reported metrics come from the generic control-plane stub, audit-viewer replay mock, and OPA gateway in this repository."
   },
-  "metric": "gateway_m1_m4",
-  "opa_bin": "gateway/.bin/opa",
-  "opa_version": "Version: 1.0.0\nBuild Commit: 00cc7ae2757b456f60e211ea55319175ae669556\nBuild Timestamp: 2024-12-20T21:14:34Z\nBuild Hostname: \nGo Version: go1.23.1\nPlatform: linux/amd64\nRego Version: v1\nWebAssembly: unavailable",
-  "policy": "gateway/policies/governance.rego"
+  "metric": "M1"
 }
