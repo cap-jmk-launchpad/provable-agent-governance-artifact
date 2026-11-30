@@ -254,6 +254,7 @@ def main() -> None:
         f"{1000.0 * m2.get('halt_to_reject_s_pooled_std', m2['halt_to_reject_s_std']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoReport}}{{{fmt(1000.0 * m2.get('halt_to_reject_s_pooled_mean', m2['halt_to_reject_s_mean']), 1000.0 * m2.get('halt_to_reject_s_pooled_std', m2['halt_to_reject_s_std']), n2)}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoMed}}{{{1000.0 * m2.get('halt_to_reject_s_median', m2['halt_to_reject_s_mean']):.3f}\\,ms}}",
+        f"\\newcommand{{\\EvalMTwoHaltMedMs}}{{{1000.0 * m2.get('halt_to_reject_s_median', m2['halt_to_reject_s_mean']):.3f}}}",
         f"\\newcommand{{\\EvalMTwoPtf}}{{{1000.0 * m2.get('halt_to_reject_s_p95', m2['halt_to_reject_s_mean']):.3f}}}",
         f"\\newcommand{{\\EvalMTwoPtfMs}}{{{1000.0 * m2.get('halt_to_reject_s_p95', m2['halt_to_reject_s_mean']):.3f}\\,ms}}",
         f"\\newcommand{{\\EvalMTwoPnn}}{{{m2_p99_ms:.3f}}}",
